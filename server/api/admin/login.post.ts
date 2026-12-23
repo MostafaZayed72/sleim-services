@@ -6,10 +6,10 @@ export default defineEventHandler(async (event) => {
   const password = body?.password || ''
 
   const config = useRuntimeConfig()
-  const expectedEmail = (config.adminEmail || process.env.ADMIN_EMAIL || 'admin@sleimservices.com')
+  const expectedEmail = (config.adminEmail || process.env.ADMIN_EMAIL || 'admin')
     .trim()
     .toLowerCase()
-  const expectedPassword = config.adminPassword || process.env.ADMIN_PASSWORD || ''
+  const expectedPassword = config.adminPassword || process.env.ADMIN_PASSWORD || '123456'
 
   if (!expectedPassword) {
     throw createError({
@@ -21,7 +21,7 @@ export default defineEventHandler(async (event) => {
   if (email !== expectedEmail || password !== expectedPassword) {
     throw createError({
       statusCode: 401,
-      statusMessage: 'البريد الإلكتروني أو كلمة المرور غير صحيحة',
+      statusMessage: 'اسم المستخدم أو كلمة المرور غير صحيحة',
     })
   }
 

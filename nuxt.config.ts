@@ -14,8 +14,8 @@ export default defineNuxtConfig({
     cloudinaryCloudName: process.env.CLOUDINARY_CLOUD_NAME || '',
     cloudinaryApiKey: process.env.CLOUDINARY_API_KEY || '',
     cloudinaryApiSecret: process.env.CLOUDINARY_API_SECRET || '',
-    adminEmail: process.env.ADMIN_EMAIL || 'admin@sleimservices.com',
-    adminPassword: process.env.ADMIN_PASSWORD || '',
+    adminEmail: process.env.ADMIN_EMAIL || 'admin',
+    adminPassword: process.env.ADMIN_PASSWORD || '123456',
     adminSessionSecret: process.env.ADMIN_SESSION_SECRET || '',
     public: {
       siteUrl: process.env.SITE_URL || 'https://sleim.vercel.app',

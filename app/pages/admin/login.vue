@@ -3,7 +3,7 @@ useSeoMeta({
   title: 'تسجيل دخول لوحة التحكم | شركة سليم',
 })
 
-const email = ref('admin@sleimservices.com')
+const email = ref('admin')
 const password = ref('')
 const loading = ref(false)
 const errorMessage = ref('')
@@ -59,14 +59,15 @@ async function handleLogin() {
       <form class="mt-7 space-y-4" @submit.prevent="handleLogin">
         <div>
           <label for="admin-email" class="mb-1.5 block text-xs font-semibold text-slate-700 dark:text-slate-300">
-            البريد الإلكتروني
+            اسم المستخدم
           </label>
           <input
             id="admin-email"
             v-model="email"
-            type="email"
+            type="text"
             required
             dir="ltr"
+            placeholder="admin"
             class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-left text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           />
         </div>
