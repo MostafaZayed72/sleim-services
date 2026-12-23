@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { businessInfo } from '~/data/business'
+
+const { services } = useSiteContent()
 </script>
 
 <template>
@@ -21,7 +23,7 @@ import { businessInfo } from '~/data/business'
 
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <article
-          v-for="(service, index) in businessInfo.services"
+          v-for="(service, index) in services"
           :key="service.id"
           class="group relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e56b24]/50 hover:shadow-xl hover:shadow-[#e56b24]/5 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-[#e8c652]/50"
           data-aos="fade-up"

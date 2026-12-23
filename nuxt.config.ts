@@ -8,8 +8,17 @@ export default defineNuxtConfig({
   modules: ['@nuxtjs/color-mode'],
 
   runtimeConfig: {
+    supabaseUrl: process.env.SUPABASE_URL || '',
+    supabaseAnonKey: process.env.SUPABASE_ANON_KEY || '',
+    supabaseServiceRoleKey: process.env.SUPABASE_SERVICE_ROLE_KEY || '',
+    cloudinaryCloudName: process.env.CLOUDINARY_CLOUD_NAME || '',
+    cloudinaryApiKey: process.env.CLOUDINARY_API_KEY || '',
+    cloudinaryApiSecret: process.env.CLOUDINARY_API_SECRET || '',
+    adminEmail: process.env.ADMIN_EMAIL || 'admin@sleimservices.com',
+    adminPassword: process.env.ADMIN_PASSWORD || '',
+    adminSessionSecret: process.env.ADMIN_SESSION_SECRET || '',
     public: {
-      siteUrl: 'https://sleimservices.com',
+      siteUrl: process.env.SITE_URL || 'https://sleim.vercel.app',
     },
   },
 
@@ -38,7 +47,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'شركة سليم لصيانة الأجهزة المنزلية (Sleim Services) — مركز صيانة مستقل متخصص في صيانة الغسالات، الثلاجات، الديب فريزر، التكييفات، البوتاجازات، والميكروويف بقطع غيار أصلية وضمان معتمد.',
+            'شركة سليم لصيانة الأجهزة المنزلية (Sleim Services) — مركز صيانة مستقل متخصص في صيانة الغسالات، الثلاجات، الديب فريزر، التكييفات، البوتاجازات، والميكروويف في الإسكندرية وجميع المحافظات.',
         },
       ],
       link: [

@@ -1,15 +1,17 @@
 <script setup lang="ts">
-import { businessInfo } from '~/data/business'
+const { testimonials } = useSiteContent()
 
 const topRowReviews = computed(() => {
-  const half = Math.ceil(businessInfo.testimonials.length / 2)
-  return businessInfo.testimonials.slice(0, half)
+  const list = testimonials.value
+  const half = Math.ceil(list.length / 2)
+  return list.slice(0, half)
 })
 
 const bottomRowReviews = computed(() => {
-  const half = Math.ceil(businessInfo.testimonials.length / 2)
-  const rest = businessInfo.testimonials.slice(half)
-  return rest.length ? rest : businessInfo.testimonials
+  const list = testimonials.value
+  const half = Math.ceil(list.length / 2)
+  const rest = list.slice(half)
+  return rest.length ? rest : list
 })
 </script>
 

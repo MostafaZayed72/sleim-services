@@ -1,19 +1,21 @@
 <script setup lang="ts">
 import { businessInfo, type GalleryItem } from '~/data/business'
 
+const { gallery } = useSiteContent()
+
 const selectedCategory = ref('الكل')
 const activePhoto = ref<GalleryItem | null>(null)
 
 const categories = computed(() => {
-  const unique = new Set(businessInfo.gallery.map((item) => item.category))
+  const unique = new Set(gallery.value.map((item) => item.category))
   return ['الكل', ...Array.from(unique)]
 })
 
 const filteredGallery = computed(() => {
   if (selectedCategory.value === 'الكل') {
-    return businessInfo.gallery
+    return gallery.value
   }
-  return businessInfo.gallery.filter((item) => item.category === selectedCategory.value)
+  return gallery.value.filter((item) => item.category === selectedCategory.value)
 })
 </script>
 

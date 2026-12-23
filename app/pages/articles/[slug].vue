@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import { businessInfo, getPublishedArticles } from '~/data/business'
+import { businessInfo } from '~/data/business'
 
 const route = useRoute()
 const slug = computed(() => String(route.params.slug || ''))
 
-const publishedArticles = computed(() => getPublishedArticles())
+const { articles: publishedArticles } = useSiteContent()
 
 const article = computed(() =>
   publishedArticles.value.find((item) => item.slug === slug.value)

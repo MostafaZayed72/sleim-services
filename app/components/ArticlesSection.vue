@@ -1,7 +1,7 @@
 <script setup lang="ts">
-import { getPublishedArticles } from '~/data/business'
+const { articles } = useSiteContent()
 
-const latestArticles = computed(() => getPublishedArticles().slice(0, 3))
+const latestArticles = computed(() => articles.value.slice(0, 3))
 </script>
 
 <template>

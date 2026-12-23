@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { businessInfo, getPublishedArticles } from '~/data/business'
+import { businessInfo } from '~/data/business'
+
+const { articles: publishedArticles } = useSiteContent()
 
 const config = useRuntimeConfig()
 const requestUrl = useRequestURL()
@@ -30,8 +32,6 @@ useSeoMeta({
     'دليلك الشامل لصيانة الأجهزة المنزلية واكتشاف الأعطال مبكراً والحفاظ على كفاءة التشغيل.',
   twitterImage: ogImageUrl,
 })
-
-const publishedArticles = computed(() => getPublishedArticles())
 
 const selectedCategory = ref('الكل')
 
