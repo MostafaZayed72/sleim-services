@@ -1,5 +1,47 @@
 <script setup lang="ts">
 import { businessInfo } from '~/data/business'
+
+const heroSlides = [
+  {
+    src: '/images/service-washing.jpg',
+    alt: 'صيانة الغسالات الأوتوماتيك في الإسكندرية - شركة سليم',
+  },
+  {
+    src: '/images/service-fridge.jpg',
+    alt: 'صيانة الثلاجات والديب فريزر النوفروست - شركة سليم',
+  },
+  {
+    src: '/images/service-ac.jpg',
+    alt: 'صيانة وشحن وتنظيف التكييفات - شركة سليم',
+  },
+  {
+    src: '/images/service-stove.jpg',
+    alt: 'صيانة البوتاجازات والأفران - شركة سليم',
+  },
+  {
+    src: '/images/service-dishwasher.jpg',
+    alt: 'صيانة غسالات الأطباق والميكروويف - شركة سليم',
+  },
+  {
+    src: '/images/service-electronics.jpg',
+    alt: 'إصلاح البوردات الإلكترونية للأجهزة المنزلية - شركة سليم',
+  },
+]
+
+const activeSlide = ref(0)
+let slideTimer: ReturnType<typeof setInterval> | null = null
+
+onMounted(() => {
+  slideTimer = setInterval(() => {
+    activeSlide.value = (activeSlide.value + 1) % heroSlides.length
+  }, 5500)
+})
+
+onUnmounted(() => {
+  if (slideTimer) {
+    clearInterval(slideTimer)
+  }
+})
 </script>
 
 <template>
@@ -7,23 +49,28 @@ import { businessInfo } from '~/data/business'
     id="hero"
     class="relative flex min-h-[calc(100svh-4.5rem)] w-full items-center overflow-hidden bg-navy-950 py-10 sm:py-16 lg:py-20"
   >
-    <!-- Full-bleed Responsive Background Video (Mobile & Desktop) -->
-    <video
-      autoplay
-      loop
-      muted
-      playsinline
-      preload="metadata"
-      aria-hidden="true"
-      class="pointer-events-none absolute inset-0 h-full w-full object-cover object-center"
-    >
-      <source src="/videos/hero-maintenance.mp4" type="video/mp4" />
-    </video>
+    <!-- Responsive Full-Bleed Ken Burns Image Carousel -->
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 overflow-hidden">
+      <div
+        v-for="(slide, idx) in heroSlides"
+        :key="slide.src"
+        class="absolute inset-0 transition-opacity duration-1000 ease-in-out"
+        :class="activeSlide === idx ? 'opacity-100' : 'opacity-0'"
+      >
+        <img
+          :src="slide.src"
+          :alt="slide.alt"
+          class="h-full w-full object-cover object-center"
+          :class="{ 'animate-ken-burns': activeSlide === idx }"
+          :loading="idx === 0 ? 'eager' : 'lazy'"
+        />
+      </div>
+    </div>
 
     <!-- Adaptive Contrast Overlay -->
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute inset-0 bg-gradient-to-b from-navy-950/80 via-navy-950/65 to-navy-950/85 lg:bg-gradient-to-l lg:from-navy-950/90 lg:via-navy-950/75 lg:to-navy-950/55"
+      class="pointer-events-none absolute inset-0 bg-gradient-to-b from-navy-950/85 via-navy-950/70 to-navy-950/90 lg:bg-gradient-to-l lg:from-navy-950/92 lg:via-navy-950/75 lg:to-navy-950/55"
     />
 
     <!-- Subtle Brand Ambient Glow -->
@@ -115,6 +162,19 @@ import { businessInfo } from '~/data/business'
                 {{ item.label }}
               </div>
             </div>
+          </div>
+
+          <!-- Carousel Dots -->
+          <div class="mt-5 flex items-center justify-center gap-2 lg:justify-start">
+            <button
+              v-for="(slide, idx) in heroSlides"
+              :key="slide.src"
+              type="button"
+              :aria-label="`عرض الصورة ${idx + 1}`"
+              class="h-1.5 rounded-full transition-all duration-300"
+              :class="activeSlide === idx ? 'w-7 bg-[#e56b24]' : 'w-2 bg-white/35 hover:bg-white/60'"
+              @click="activeSlide = idx"
+            />
           </div>
         </div>
 
