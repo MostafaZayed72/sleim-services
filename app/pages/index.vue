@@ -27,7 +27,7 @@ useSeoMeta({
   twitterDescription: businessInfo.tagline,
   twitterImage: ogImageUrl,
 })
-s
+
 useHead({
   link: [{ rel: 'canonical', href: canonicalUrl }],
   script: [
