@@ -82,7 +82,7 @@ export const allBrands: BrandListItem[] = [
     nameAr: 'شارب',
     nameEn: 'SHARP',
     accentColor: '#e60012',
-    summary: 'صيانة ثلاجات شارب النوفروست وتكييفات وميكروويف شارب بضمان 12 شهراً.',
+    summary: 'صيانة ثلاجات شارب النوفروست وتكييفات وميكروويف شارب بضمان 6 شهور.',
     appliances: ['ثلاجات', 'تكييفات', 'ميكروويف', 'ديب فريزر'],
     hasDedicatedPage: false,
   },
@@ -157,22 +157,22 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
     nameAr: 'توشيبا',
     nameEn: 'TOSHIBA',
     accentColor: '#e60012',
-    heroImage: '/images/service-washing.jpg',
-    seoTitle: 'صيانة أجهزة توشيبا بالمنزل في الإسكندرية | ضمان 12 شهراً — شركة سليم',
+    heroImage: '/images/brands/toshiba-washing.jpg',
+    seoTitle: 'صيانة أجهزة توشيبا بالمنزل في الإسكندرية | ضمان 6 شهور — شركة سليم',
     seoDescription:
-      'مركز صيانة مستقل متخصص في صيانة غسالات وثلاجات وديب فريزر وتكييفات وميكروويف توشيبا بالمنزل في الإسكندرية. وصول نفس اليوم، قطع غيار أصلية، وضمان 12 شهراً.',
+      'مركز صيانة مستقل متخصص في صيانة غسالات وثلاجات وديب فريزر وتكييفات وميكروويف توشيبا بالمنزل في الإسكندرية. وصول نفس اليوم، قطع غيار أصلية، وضمان 6 شهور.',
     keywords:
       'صيانة توشيبا, صيانة غسالات توشيبا, صيانة ثلاجات توشيبا, صيانة ديب فريزر توشيبا, صيانة توشيبا الإسكندرية, تصليح أجهزة توشيبا',
     badge: 'مركز صيانة مستقل لأجهزة توشيبا • خارج الضمان',
     heroTitle: 'صيانة أجهزة توشيبا بالمنزل',
-    heroHighlight: 'في نفس اليوم بضمان 12 شهراً',
+    heroHighlight: 'في نفس اليوم بضمان 6 شهور',
     heroSubtitle:
       'فنيون متخصصون في إصلاح غسالات وثلاجات وديب فريزر وتكييفات وميكروويف توشيبا في منزلك بالإسكندرية بأحدث أجهزة الفحص، قطع غيار أصلية، وشهادة ضمان مكتوبة.',
     whatsappPrefill:
       'مرحباً شركة سليم، أرغب في حجز صيانة لجهاز توشيبا بالمنزل.',
     highlights: [
       { value: 'نفس اليوم', label: 'وصول الفني لمنزلك' },
-      { value: '12 شهراً', label: 'ضمان مكتوب على الصيانة' },
+      { value: '6 شهور', label: 'ضمان مكتوب على الصيانة' },
       { value: '100% بالمنزل', label: 'إصلاح فوري دون نقل' },
       { value: 'قطع أصلية', label: 'فحص إلكتروني دقيق' },
     ],
@@ -180,7 +180,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات توشيبا',
         icon: 'washing',
-        image: '/images/service-washing.jpg',
+        image: '/images/brands/toshiba-washing.jpg',
         description:
           'إصلاح شامل لغسالات توشيبا الفوق أوتوماتيك والأوتوماتيك (العادية والإنفرتر) بأدوات فحص متطورة.',
         commonFaults: [
@@ -193,7 +193,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ثلاجات توشيبا',
         icon: 'fridge',
-        image: '/images/service-fridge.jpg',
+        image: '/images/brands/toshiba-fridge.jpg',
         description:
           'معالجة جميع أعطال ثلاجات توشيبا النوفروست والإنفرتر في المنزل مع الحفاظ على كفاءة التبريد.',
         commonFaults: [
@@ -206,7 +206,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ديب فريزر توشيبا',
         icon: 'fridge',
-        image: '/images/service-electronics.jpg',
+        image: '/images/brands/toshiba-freezer.jpg',
         description:
           'إصلاح أعطال ديب فريزر توشيبا الرأسي والأفقي (5، 6، 7 درج) وشحن الفريون الأصلي بدقة.',
         commonFaults: [
@@ -219,7 +219,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة تكييفات وميكروويف توشيبا',
         icon: 'ac',
-        image: '/images/service-ac.jpg',
+        image: '/images/brands/toshiba-ac.jpg',
         description:
           'تنظيف وشحن تكييفات توشيبا وإصلاح أعطال الميكروويف (توقف التسخين، الشرارة، أعطال التاتش).',
         commonFaults: [
@@ -234,7 +234,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         question: 'هل شركة سليم تابعة لتوكيل توشيبا الرسمي؟',
         answer:
-          'نحن مركز صيانة مستقل (خارج الضمان) متخصص في إصلاح أجهزة توشيبا بأعلى جودة ولسنا تابعين للتوكيل الرسمي، ونقدم ضماناً مكتوباً من شركتنا لمدة 12 شهراً على قطع الغيار وأعمال الصيانة.',
+          'نحن مركز صيانة مستقل (خارج الضمان) متخصص في إصلاح أجهزة توشيبا بأعلى جودة ولسنا تابعين للتوكيل الرسمي، ونقدم ضماناً مكتوباً من شركتنا لمدة 6 شهور على قطع الغيار وأعمال الصيانة.',
       },
       {
         question: 'هل يتم إصلاح جهاز توشيبا في المنزل؟',
@@ -258,22 +258,22 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
     nameAr: 'سامسونج',
     nameEn: 'SAMSUNG',
     accentColor: '#1428a0',
-    heroImage: '/images/service-fridge.jpg',
-    seoTitle: 'صيانة أجهزة سامسونج بالمنزل في الإسكندرية | ضمان 12 شهراً — شركة سليم',
+    heroImage: '/images/brands/samsung-washing.jpg',
+    seoTitle: 'صيانة أجهزة سامسونج بالمنزل في الإسكندرية | ضمان 6 شهور — شركة سليم',
     seoDescription:
-      'مركز صيانة مستقل متخصص في صيانة غسالات إيكوبابل وثلاجات توين كولينج وتكييفات وغسالات أطباق وميكروويف سامسونج بالمنزل في الإسكندرية بضمان 12 شهراً.',
+      'مركز صيانة مستقل متخصص في صيانة غسالات إيكوبابل وثلاجات توين كولينج وتكييفات وغسالات أطباق وميكروويف سامسونج بالمنزل في الإسكندرية بضمان 6 شهور.',
     keywords:
       'صيانة سامسونج, صيانة غسالات سامسونج, صيانة ثلاجات سامسونج, صيانة تكييفات سامسونج, صيانة سامسونج الإسكندرية, تصليح أجهزة سامسونج',
     badge: 'مركز صيانة مستقل لأجهزة سامسونج • خارج الضمان',
     heroTitle: 'صيانة أجهزة سامسونج بالمنزل',
-    heroHighlight: 'بأحدث أجهزة الفحص وضمان 12 شهراً',
+    heroHighlight: 'بأحدث أجهزة الفحص وضمان 6 شهور',
     heroSubtitle:
       'فنيون متخصصون في صيانة غسالات سامسونج إيكوبابل، ثلاجات توين كولينج الديجيتال، تكييفات الإنفرتر، وغسالات الأطباق والميكروويف بالمنزل في الإسكندرية بقطع غيار أصلية.',
     whatsappPrefill:
       'مرحباً شركة سليم، أرغب في حجز صيانة لجهاز سامسونج بالمنزل.',
     highlights: [
       { value: 'نفس اليوم', label: 'سرعة استجابة فورية' },
-      { value: '12 شهراً', label: 'ضمان مكتوب ومعتمد' },
+      { value: '6 شهور', label: 'ضمان مكتوب ومعتمد' },
       { value: 'فحص ديجيتال', label: 'تشخيص أكواد الأعطال بدقة' },
       { value: 'إصلاح منزلي', label: 'دون نقل الجهاز من بيتك' },
     ],
@@ -281,7 +281,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات سامسونج إيكوبابل',
         icon: 'washing',
-        image: '/images/service-washing.jpg',
+        image: '/images/brands/samsung-washing.jpg',
         description:
           'إصلاح كافة أعطال غسالات سامسونج الأوتوماتيك والديجيتال (EcoBubble / AddWash) وحل أكواد الخطأ.',
         commonFaults: [
@@ -294,7 +294,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ثلاجات سامسونج توين كولينج',
         icon: 'fridge',
-        image: '/images/service-fridge.jpg',
+        image: '/images/brands/samsung-fridge.jpg',
         description:
           'صيانة متخصصة لثلاجات سامسونج الديجيتال والإنفرتر والسايد باي سايد (Twin Cooling) بضمان شامل.',
         commonFaults: [
@@ -307,7 +307,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة تكييفات سامسونج إنفرتر',
         icon: 'ac',
-        image: '/images/service-ac.jpg',
+        image: '/images/brands/samsung-ac.jpg',
         description:
           'صيانة وشحن وتنظيف تكييفات سامسونج سبليت والإنفرتر وإصلاح أعطال الكارتة الخارجية والداخلية.',
         commonFaults: [
@@ -320,7 +320,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات أطباق وميكروويف سامسونج',
         icon: 'dishwasher',
-        image: '/images/service-dishwasher.jpg',
+        image: '/images/brands/samsung-dishwasher.jpg',
         description:
           'إصلاح غسالات أطباق وميكروويف سامسونج بالمنزل مع توفير قطع الغيار الأصلية بضمان مكتوب.',
         commonFaults: [
@@ -335,7 +335,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         question: 'هل أنتم التوكيل الرسمي لشركة سامسونج؟',
         answer:
-          'نحن مركز صيانة مستقل (خارج الضمان) متخصص في صيانة أجهزة سامسونج في الإسكندرية ولسنا تابعين للتوكيل الرسمي، ونقدم شهادة ضمان مكتوبة لمدة 12 شهراً على أعمال الصيانة وقطع الغيار.',
+          'نحن مركز صيانة مستقل (خارج الضمان) متخصص في صيانة أجهزة سامسونج في الإسكندرية ولسنا تابعين للتوكيل الرسمي، ونقدم شهادة ضمان مكتوبة لمدة 6 شهور على أعمال الصيانة وقطع الغيار.',
       },
       {
         question: 'هل تتعاملون مع غسالات وثلاجات سامسونج الديجيتال الإنفرتر؟',
@@ -345,7 +345,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         question: 'هل تتوفر قطع غيار أصلية لأجهزة سامسونج؟',
         answer:
-          'نعم، نوفر قطع غيار أصلية ومعتمدة مع ضمان مكتوب لمدة 12 شهراً على القطعة المستبدلة.',
+          'نعم، نوفر قطع غيار أصلية ومعتمدة مع ضمان مكتوب لمدة 6 شهور على القطعة المستبدلة.',
       },
       {
         question: 'كيف أحجز زيارة فني صيانة سامسونج؟',

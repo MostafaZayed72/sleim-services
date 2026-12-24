@@ -55,7 +55,7 @@ import { businessInfo } from '~/data/business'
               مركز صيانة مستقل • تغطية شاملة
             </span>
             <h3 class="mt-3 text-2xl font-bold sm:text-3xl">
-              الأجهزة التي نصلحها في منزلك بضمان 12 شهراً
+              الأجهزة التي نصلحها في منزلك بضمان 6 شهور
             </h3>
             <p class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
               {{ businessInfo.disclaimer }}
