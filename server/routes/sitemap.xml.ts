@@ -7,6 +7,9 @@ export default defineEventHandler((event) => {
 
   const staticRoutes = [
     { loc: `${siteUrl}/`, changefreq: 'weekly', priority: '1.0', lastmod: today },
+    { loc: `${siteUrl}/brands`, changefreq: 'weekly', priority: '0.9', lastmod: today },
+    { loc: `${siteUrl}/brands/toshiba`, changefreq: 'weekly', priority: '0.9', lastmod: today },
+    { loc: `${siteUrl}/brands/samsung`, changefreq: 'weekly', priority: '0.9', lastmod: today },
     { loc: `${siteUrl}/articles`, changefreq: 'daily', priority: '0.9', lastmod: today },
   ]
 

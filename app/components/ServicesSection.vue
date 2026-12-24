@@ -176,14 +176,42 @@ const { services } = useSiteContent()
         </div>
 
         <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
-          <span
-            v-for="brand in businessInfo.brandsServiced"
-            :key="brand"
-            dir="ltr"
-            class="rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-[#0858a6]/50 hover:text-[#0858a6] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-[#e8c652]/50 dark:hover:text-[#e8c652]"
+          <template v-for="brand in businessInfo.brandsServiced" :key="brand">
+            <NuxtLink
+              v-if="brand.includes('Toshiba')"
+              to="/brands/toshiba"
+              dir="ltr"
+              class="rounded-full border border-[#e56b24]/45 bg-[#e56b24]/5 px-4 py-1.5 text-xs font-bold text-[#e56b24] transition hover:bg-[#e56b24] hover:text-white dark:border-[#e8c652]/45 dark:bg-[#e8c652]/10 dark:text-[#e8c652] dark:hover:bg-[#e8c652] dark:hover:text-navy-950"
+            >
+              {{ brand }}
+            </NuxtLink>
+            <NuxtLink
+              v-else-if="brand.includes('Samsung')"
+              to="/brands/samsung"
+              dir="ltr"
+              class="rounded-full border border-[#0858a6]/45 bg-[#0858a6]/5 px-4 py-1.5 text-xs font-bold text-[#0858a6] transition hover:bg-[#0858a6] hover:text-white dark:border-sky-400/45 dark:bg-sky-400/10 dark:text-sky-300 dark:hover:bg-sky-400 dark:hover:text-navy-950"
+            >
+              {{ brand }}
+            </NuxtLink>
+            <NuxtLink
+              v-else
+              to="/brands"
+              dir="ltr"
+              class="rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-[#0858a6]/50 hover:text-[#0858a6] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-[#e8c652]/50 dark:hover:text-[#e8c652]"
+            >
+              {{ brand }}
+            </NuxtLink>
+          </template>
+        </div>
+
+        <div class="mt-5 text-center">
+          <NuxtLink
+            to="/brands"
+            class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0858a6] transition hover:text-[#e56b24] dark:text-[#e8c652]"
           >
-            {{ brand }}
-          </span>
+            <span>تصفح جميع الماركات وشعاراتها</span>
+            <span>←</span>
+          </NuxtLink>
         </div>
       </div>
     </div>

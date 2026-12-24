@@ -6,6 +6,7 @@ const mobileMenuOpen = ref(false)
 const navLinks = [
   { label: 'الرئيسية', to: '/#hero' },
   { label: 'خدماتنا', to: '/#services' },
+  { label: 'الماركات', to: '/brands' },
   { label: 'معرض الأعمال', to: '/#gallery' },
   { label: 'آراء العملاء', to: '/#testimonials' },
   { label: 'المقالات', to: '/articles' },
