@@ -9,16 +9,26 @@ import { businessInfo } from '~/data/business'
       target="_blank"
       rel="noopener noreferrer"
       aria-label="تواصل عبر واتساب"
-      class="flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/35 transition hover:scale-105 hover:bg-[#20bd5a] sm:h-13 sm:w-13"
+      class="animate-contact-shake relative flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-lg shadow-[#25D366]/35 transition hover:scale-105 hover:bg-[#20bd5a] sm:h-13 sm:w-13"
     >
+      <span
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 -z-10 animate-ping rounded-full bg-[#25D366]/60"
+      />
       <WhatsappIcon class="h-7 w-7" />
     </a>
 
     <a
       :href="businessInfo.phones[0].tel"
       aria-label="اتصال مباشر"
-      class="flex h-11 w-11 items-center justify-center rounded-full bg-[#e56b24] text-white shadow-lg shadow-[#e56b24]/35 transition hover:scale-105 hover:bg-[#d15c18] sm:h-13 sm:w-13"
+      class="animate-contact-shake relative flex h-11 w-11 items-center justify-center rounded-full bg-[#e56b24] text-white shadow-lg shadow-[#e56b24]/35 transition hover:scale-105 hover:bg-[#d15c18] sm:h-13 sm:w-13"
+      style="animation-delay: 1.3s"
     >
+      <span
+        aria-hidden="true"
+        class="pointer-events-none absolute inset-0 -z-10 animate-ping rounded-full bg-[#e56b24]/60"
+        style="animation-delay: 0.5s"
+      />
       <svg
         xmlns="http://www.w3.org/2000/svg"
         class="h-6 w-6"

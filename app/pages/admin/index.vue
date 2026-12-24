@@ -25,7 +25,6 @@ const testimonials = ref<any[]>([])
 const articles = ref<any[]>([])
 
 const loadingData = ref(false)
-const seeding = ref(false)
 const statusMessage = ref('')
 const errorMessage = ref('')
 
@@ -100,7 +99,7 @@ async function loadAllData() {
     articles.value = a
   } catch (err: any) {
     errorMessage.value =
-      err?.data?.statusMessage || err?.statusMessage || 'تعذر تحميل البيانات من سوبابيز'
+      err?.data?.statusMessage || err?.statusMessage || 'تعذر تحميل البيانات'
   } finally {
     loadingData.value = false
   }
@@ -125,22 +124,6 @@ onMounted(async () => {
 async function handleLogout() {
   await $fetch('/api/admin/logout', { method: 'POST' })
   await navigateTo('/admin/login')
-}
-
-async function handleSeed() {
-  seeding.value = true
-  statusMessage.value = ''
-  errorMessage.value = ''
-  try {
-    await $fetch('/api/admin/seed', { method: 'POST' })
-    statusMessage.value = 'تم استيراد جميع البيانات الافتراضية إلى سوبابيز بنجاح!'
-    await loadAllData()
-  } catch (err: any) {
-    errorMessage.value =
-      err?.data?.statusMessage || err?.statusMessage || 'فشل استيراد البيانات إلى سوبابيز'
-  } finally {
-    seeding.value = false
-  }
 }
 
 function openCreate() {
@@ -311,16 +294,6 @@ async function deleteItem(id: string) {
         </div>
 
         <div class="flex flex-wrap items-center gap-2.5">
-          <button
-            v-if="sessionInfo.supabaseConfigured"
-            type="button"
-            :disabled="seeding"
-            class="rounded-xl border border-[#0858a6]/40 bg-[#0858a6]/10 px-4 py-2 text-xs font-bold text-[#0858a6] transition hover:bg-[#0858a6]/20 disabled:opacity-50 dark:text-sky-300"
-            @click="handleSeed"
-          >
-            {{ seeding ? 'جاري الاستيراد...' : 'استيراد البيانات الافتراضية إلى سوبابيز' }}
-          </button>
-
           <NuxtLink
             to="/"
             class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-semibold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
@@ -335,37 +308,6 @@ async function deleteItem(id: string) {
           >
             تسجيل الخروج
           </button>
-        </div>
-      </div>
-
-      <!-- Integration Status Badges -->
-      <div class="mt-5 grid gap-3 sm:grid-cols-2">
-        <div
-          class="flex items-center justify-between rounded-2xl border p-4 text-xs"
-          :class="
-            sessionInfo.supabaseConfigured
-              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300'
-              : 'border-amber-500/40 bg-amber-500/10 text-amber-800 dark:text-amber-300'
-          "
-        >
-          <span class="font-bold">قاعدة بيانات سوبابيز</span>
-          <span>
-            {{ sessionInfo.supabaseConfigured ? 'متصل وجاهز ✓' : 'غير مكتمل — أضف المفاتيح في .env' }}
-          </span>
-        </div>
-
-        <div
-          class="flex items-center justify-between rounded-2xl border p-4 text-xs"
-          :class="
-            sessionInfo.cloudinaryConfigured
-              ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-800 dark:text-emerald-300'
-              : 'border-amber-500/40 bg-amber-500/10 text-amber-800 dark:text-amber-300'
-          "
-        >
-          <span class="font-bold">رفع الصور عبر كلاودينري</span>
-          <span>
-            {{ sessionInfo.cloudinaryConfigured ? 'متصل وجاهز ✓' : 'غير مكتمل — أضف المفاتيح في .env' }}
-          </span>
         </div>
       </div>
 
@@ -577,7 +519,7 @@ async function deleteItem(id: string) {
       <!-- Items List -->
       <div class="mt-6">
         <div v-if="!sessionInfo.supabaseConfigured" class="rounded-3xl border border-slate-200 bg-white p-8 text-center text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-400">
-          يرجى ملء متغيرات سوبابيز في ملف البيئة وتشغيل ملف قاعدة البيانات في محرر سوبابيز أولاً، ثم أعد تحميل هذه الصفحة.
+          تعذر الاتصال بقاعدة البيانات حالياً، يرجى التحقق من إعدادات البيئة ثم إعادة تحميل الصفحة.
         </div>
 
         <div v-else-if="loadingData" class="py-16 text-center text-sm text-slate-500">

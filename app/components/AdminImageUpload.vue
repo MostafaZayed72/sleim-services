@@ -34,7 +34,7 @@ async function handleFileChange(event: Event) {
     emit('update:modelValue', res.url)
   } catch (err: any) {
     uploadError.value =
-      err?.data?.statusMessage || err?.statusMessage || 'تعذر رفع الصورة إلى كلاودينري'
+      err?.data?.statusMessage || err?.statusMessage || 'تعذر رفع الصورة'
   } finally {
     uploading.value = false
     if (fileInput.value) {
@@ -73,8 +73,8 @@ async function handleFileChange(event: Event) {
             class="inline-flex items-center gap-2 rounded-xl bg-[#0858a6] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#064585] disabled:opacity-60"
             @click="fileInput?.click()"
           >
-            <span v-if="uploading">جاري الرفع إلى كلاودينري...</span>
-            <span v-else>رفع صورة عبر كلاودينري</span>
+            <span v-if="uploading">جاري رفع الصورة...</span>
+            <span v-else>رفع صورة</span>
           </button>
 
           <span class="text-[11px] text-slate-500 dark:text-slate-400">
@@ -86,7 +86,7 @@ async function handleFileChange(event: Event) {
           :value="props.modelValue"
           type="text"
           dir="ltr"
-          placeholder="https://res.cloudinary.com/... أو /images/..."
+          placeholder="https://... أو /images/..."
           class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-left text-xs text-slate-900 outline-none transition focus:border-[#e56b24] dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           @input="emit('update:modelValue', ($event.target as HTMLInputElement).value)"
         />
