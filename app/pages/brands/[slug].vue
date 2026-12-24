@@ -173,32 +173,50 @@ const steps = [
           <!-- Right Conversion Card -->
           <div class="lg:col-span-4">
             <div
-              class="rounded-3xl border border-white/15 bg-white/5 p-6 backdrop-blur-md"
+              class="overflow-hidden rounded-3xl border border-white/15 bg-white/5 backdrop-blur-md"
             >
-              <h2 class="text-lg font-bold text-white">
-                احجز موعد صيانة {{ brand.nameAr }} في دقيقة
-              </h2>
-              <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
-                تواصل مباشر مع فريق الدعم الفني لتحديد أقرب فني متخصص لمنطقتك اليوم.
-              </p>
-
-              <div class="mt-5 grid grid-cols-2 gap-3">
+              <div class="relative aspect-[16/9] w-full overflow-hidden">
+                <img
+                  :src="brand.heroImage"
+                  :alt="`فني صيانة أجهزة ${brand.nameAr}`"
+                  class="h-full w-full object-cover"
+                />
                 <div
-                  v-for="item in brand.highlights"
-                  :key="item.label"
-                  class="rounded-2xl border border-white/10 bg-white/5 p-3.5 text-center"
+                  class="absolute inset-0 bg-gradient-to-t from-navy-950/90 via-navy-950/20 to-transparent"
+                />
+                <span
+                  class="absolute bottom-3 right-3 rounded-full bg-[#e56b24] px-3 py-1 text-[11px] font-bold text-white shadow"
                 >
-                  <div class="text-sm font-extrabold text-[#e8c652]">{{ item.value }}</div>
-                  <div class="mt-1 text-[11px] text-slate-300">{{ item.label }}</div>
-                </div>
+                  فحص وإصلاح بالمنزل
+                </span>
               </div>
 
-              <a
-                :href="businessInfo.phones[0].tel"
-                class="mt-5 flex w-full items-center justify-center gap-2 rounded-xl bg-white py-3 text-sm font-extrabold text-navy-900 transition hover:bg-slate-100"
-              >
-                <span>اطلب زيارة فني الآن</span>
-              </a>
+              <div class="p-6">
+                <h2 class="text-lg font-bold text-white">
+                  احجز موعد صيانة {{ brand.nameAr }} في دقيقة
+                </h2>
+                <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                  تواصل مباشر مع فريق الدعم الفني لتحديد أقرب فني متخصص لمنطقتك اليوم.
+                </p>
+
+                <div class="mt-4 grid grid-cols-2 gap-2.5">
+                  <div
+                    v-for="item in brand.highlights"
+                    :key="item.label"
+                    class="rounded-2xl border border-white/10 bg-white/5 p-3 text-center"
+                  >
+                    <div class="text-sm font-extrabold text-[#e8c652]">{{ item.value }}</div>
+                    <div class="mt-0.5 text-[11px] text-slate-300">{{ item.label }}</div>
+                  </div>
+                </div>
+
+                <a
+                  :href="businessInfo.phones[0].tel"
+                  class="mt-4 flex w-full items-center justify-center gap-2 rounded-xl bg-white py-3 text-sm font-extrabold text-navy-900 transition hover:bg-slate-100"
+                >
+                  <span>اطلب زيارة فني الآن</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -226,21 +244,29 @@ const steps = [
           <article
             v-for="(appliance, idx) in brand.appliances"
             :key="appliance.title"
-            class="flex flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#e56b24]/40 hover:shadow-lg sm:p-7 dark:border-slate-800 dark:bg-slate-900/80"
+            class="flex flex-col justify-between overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:border-[#e56b24]/40 hover:shadow-lg dark:border-slate-800 dark:bg-slate-900/80"
             data-aos="fade-up"
             :data-aos-delay="idx * 80"
           >
             <div>
-              <div class="flex items-center justify-between gap-3">
+              <div class="relative aspect-[16/9] w-full overflow-hidden bg-slate-200 dark:bg-slate-800">
+                <img
+                  :src="appliance.image"
+                  :alt="appliance.title"
+                  class="h-full w-full object-cover transition duration-500 hover:scale-105"
+                  loading="lazy"
+                />
+                <span
+                  class="absolute top-3 left-3 rounded-full bg-[#0858a6]/90 px-3 py-1 text-[11px] font-bold text-white shadow backdrop-blur-sm"
+                >
+                  صيانة بالمنزل
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
                 <h3 class="text-xl font-bold text-slate-900 dark:text-white">
                   {{ appliance.title }}
                 </h3>
-                <span
-                  class="rounded-full bg-[#0858a6]/10 px-3 py-1 text-[11px] font-bold text-[#0858a6] dark:bg-sky-400/10 dark:text-sky-300"
-                >
-                  بالمنزل
-                </span>
-              </div>
 
               <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
                 {{ appliance.description }}
@@ -260,9 +286,10 @@ const steps = [
                   <span>{{ fault }}</span>
                 </li>
               </ul>
+              </div>
             </div>
 
-            <div class="mt-6 flex flex-wrap gap-2.5 border-t border-slate-100 pt-4 dark:border-slate-800">
+            <div class="flex flex-wrap gap-2.5 border-t border-slate-100 px-6 pb-6 pt-4 sm:px-7 sm:pb-7 dark:border-slate-800">
               <a
                 :href="businessInfo.phones[0].tel"
                 class="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-[#e56b24] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#d15c18]"

@@ -11,6 +11,7 @@ export interface BrandListItem {
 export interface BrandApplianceItem {
   title: string
   icon: 'washing' | 'fridge' | 'ac' | 'stove' | 'dishwasher' | 'tools'
+  image: string
   description: string
   commonFaults: string[]
 }
@@ -25,6 +26,7 @@ export interface BrandPageDetail {
   nameAr: string
   nameEn: string
   accentColor: string
+  heroImage: string
   seoTitle: string
   seoDescription: string
   keywords: string
@@ -155,6 +157,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
     nameAr: 'توشيبا',
     nameEn: 'TOSHIBA',
     accentColor: '#e60012',
+    heroImage: '/images/service-washing.jpg',
     seoTitle: 'صيانة أجهزة توشيبا بالمنزل في الإسكندرية | ضمان 12 شهراً — شركة سليم',
     seoDescription:
       'مركز صيانة مستقل متخصص في صيانة غسالات وثلاجات وديب فريزر وتكييفات وميكروويف توشيبا بالمنزل في الإسكندرية. وصول نفس اليوم، قطع غيار أصلية، وضمان 12 شهراً.',
@@ -177,6 +180,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات توشيبا',
         icon: 'washing',
+        image: '/images/service-washing.jpg',
         description:
           'إصلاح شامل لغسالات توشيبا الفوق أوتوماتيك والأوتوماتيك (العادية والإنفرتر) بأدوات فحص متطورة.',
         commonFaults: [
@@ -189,6 +193,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ثلاجات توشيبا',
         icon: 'fridge',
+        image: '/images/service-fridge.jpg',
         description:
           'معالجة جميع أعطال ثلاجات توشيبا النوفروست والإنفرتر في المنزل مع الحفاظ على كفاءة التبريد.',
         commonFaults: [
@@ -201,6 +206,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ديب فريزر توشيبا',
         icon: 'fridge',
+        image: '/images/service-electronics.jpg',
         description:
           'إصلاح أعطال ديب فريزر توشيبا الرأسي والأفقي (5، 6، 7 درج) وشحن الفريون الأصلي بدقة.',
         commonFaults: [
@@ -213,6 +219,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة تكييفات وميكروويف توشيبا',
         icon: 'ac',
+        image: '/images/service-ac.jpg',
         description:
           'تنظيف وشحن تكييفات توشيبا وإصلاح أعطال الميكروويف (توقف التسخين، الشرارة، أعطال التاتش).',
         commonFaults: [
@@ -251,6 +258,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
     nameAr: 'سامسونج',
     nameEn: 'SAMSUNG',
     accentColor: '#1428a0',
+    heroImage: '/images/service-fridge.jpg',
     seoTitle: 'صيانة أجهزة سامسونج بالمنزل في الإسكندرية | ضمان 12 شهراً — شركة سليم',
     seoDescription:
       'مركز صيانة مستقل متخصص في صيانة غسالات إيكوبابل وثلاجات توين كولينج وتكييفات وغسالات أطباق وميكروويف سامسونج بالمنزل في الإسكندرية بضمان 12 شهراً.',
@@ -273,6 +281,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات سامسونج إيكوبابل',
         icon: 'washing',
+        image: '/images/service-washing.jpg',
         description:
           'إصلاح كافة أعطال غسالات سامسونج الأوتوماتيك والديجيتال (EcoBubble / AddWash) وحل أكواد الخطأ.',
         commonFaults: [
@@ -285,6 +294,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة ثلاجات سامسونج توين كولينج',
         icon: 'fridge',
+        image: '/images/service-fridge.jpg',
         description:
           'صيانة متخصصة لثلاجات سامسونج الديجيتال والإنفرتر والسايد باي سايد (Twin Cooling) بضمان شامل.',
         commonFaults: [
@@ -297,6 +307,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة تكييفات سامسونج إنفرتر',
         icon: 'ac',
+        image: '/images/service-ac.jpg',
         description:
           'صيانة وشحن وتنظيف تكييفات سامسونج سبليت والإنفرتر وإصلاح أعطال الكارتة الخارجية والداخلية.',
         commonFaults: [
@@ -309,6 +320,7 @@ export const brandPageDetails: Record<string, BrandPageDetail> = {
       {
         title: 'صيانة غسالات أطباق وميكروويف سامسونج',
         icon: 'dishwasher',
+        image: '/images/service-dishwasher.jpg',
         description:
           'إصلاح غسالات أطباق وميكروويف سامسونج بالمنزل مع توفير قطع الغيار الأصلية بضمان مكتوب.',
         commonFaults: [
