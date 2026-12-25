@@ -16,7 +16,7 @@ import { businessInfo } from '~/data/business'
               {{ businessInfo.tagline }}
             </p>
             <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
-              {{ businessInfo.address }} • <a :href="`mailto:${businessInfo.email}`" class="hover:underline" dir="ltr">{{ businessInfo.email }}</a>
+              {{ businessInfo.address }} • سجل تجاري: <span dir="ltr">{{ businessInfo.commercialRegister }}</span> • رقم ضريبي: <span dir="ltr">{{ businessInfo.taxNumber }}</span> • <a :href="`mailto:${businessInfo.email}`" class="hover:underline" dir="ltr">{{ businessInfo.email }}</a>
             </p>
           </div>
         </div>
