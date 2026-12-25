@@ -209,7 +209,7 @@ const { services } = useSiteContent()
             to="/brands"
             class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0858a6] transition hover:text-[#e56b24] dark:text-[#e8c652]"
           >
-            <span>تصفح جميع الماركات وشعاراتها</span>
+            <span>تصفح جميع الماركات التي نصلحها</span>
             <span>←</span>
           </NuxtLink>
         </div>

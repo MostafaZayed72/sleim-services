@@ -11,6 +11,7 @@ export default defineEventHandler((event) => {
     { loc: `${siteUrl}/brands/toshiba`, changefreq: 'weekly', priority: '0.9', lastmod: today },
     { loc: `${siteUrl}/brands/samsung`, changefreq: 'weekly', priority: '0.9', lastmod: today },
     { loc: `${siteUrl}/articles`, changefreq: 'daily', priority: '0.9', lastmod: today },
+    { loc: `${siteUrl}/privacy`, changefreq: 'yearly', priority: '0.5', lastmod: today },
   ]
 
   const articleRoutes = getPublishedArticles().map((article) => ({

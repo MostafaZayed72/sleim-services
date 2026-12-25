@@ -83,7 +83,7 @@ const steps = [
   {
     num: '3',
     title: 'إصلاح فوري وضمان 6 شهور',
-    desc: 'يتم الإصلاح بالمنزل بقطع غيار أصلية مع تسليمك شهادة ضمان مكتوبة ومعتمدة.',
+    desc: 'يتم الإصلاح بالمنزل بقطع غيار أصلية مع تسليمك شهادة ضمان مكتوبة من شركة سليم.',
   },
 ]
 </script>
@@ -113,11 +113,11 @@ const steps = [
         <div class="grid items-center gap-10 lg:grid-cols-12">
           <div class="lg:col-span-8">
             <div class="flex flex-wrap items-center gap-3">
-              <BrandLogoMark :slug="brand.slug" size="md" />
+              <BrandLogo size="sm" />
               <span
                 class="inline-flex items-center gap-2 rounded-full border border-[#e8c652]/35 bg-[#e8c652]/10 px-4 py-1.5 text-xs font-semibold text-[#e8c652]"
               >
-                {{ brand.badge }}
+                شركة سليم • {{ brand.badge }}
               </span>
             </div>
 
@@ -130,8 +130,15 @@ const steps = [
               {{ brand.heroSubtitle }}
             </p>
 
+            <!-- Clear Above-the-Fold Independent Service Disclosure -->
+            <div
+              class="mt-4 max-w-2xl rounded-2xl border border-amber-400/30 bg-amber-500/10 px-4 py-2.5 text-xs leading-relaxed text-amber-100"
+            >
+              تنويه مهم: شركة سليم لصيانة الأجهزة المنزلية مركز صيانة مستقل (خارج الضمان) ولا تتبع شركة {{ brand.nameAr }} أو أي توكيل رسمي.
+            </div>
+
             <!-- Primary Above-the-Fold CTAs -->
-            <div class="mt-8 flex flex-col gap-3.5 sm:flex-row sm:items-center">
+            <div class="mt-7 flex flex-col gap-3.5 sm:flex-row sm:items-center">
               <a
                 :href="businessInfo.phones[0].tel"
                 class="inline-flex items-center justify-center gap-3 rounded-2xl bg-[#e56b24] px-7 py-4 text-base font-extrabold text-white shadow-xl shadow-[#e56b24]/30 transition hover:scale-[1.02] hover:bg-[#d15c18]"
@@ -161,7 +168,7 @@ const steps = [
                 class="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-[#25D366] px-7 py-4 text-base font-extrabold text-white shadow-xl shadow-[#25D366]/25 transition hover:scale-[1.02] hover:bg-[#20bd5a]"
               >
                 <WhatsappIcon class="h-6 w-6" />
-                <span>احجز فني {{ brand.nameAr }} عبر واتساب</span>
+                <span>احجز فني عبر واتساب</span>
               </a>
             </div>
 

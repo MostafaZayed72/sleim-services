@@ -211,7 +211,7 @@ onUnmounted(() => {
                   ★
                 </span>
                 <div class="text-right">
-                  <div class="text-xs font-bold text-white">ضمان معتمد ومكتوب</div>
+                  <div class="text-xs font-bold text-white">ضمان مكتوب من شركة سليم</div>
                   <div class="text-[11px] text-slate-300">قطع غيار أصلية 100%</div>
                 </div>
               </div>

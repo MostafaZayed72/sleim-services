@@ -76,7 +76,13 @@ function getBrandWhatsappUrl(brandNameAr: string) {
         >
           <div>
             <div class="flex items-start justify-between gap-3">
-              <BrandLogoMark :slug="brand.slug" size="md" />
+              <div
+                class="inline-flex items-center gap-2 rounded-2xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs font-extrabold tracking-wide text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+                dir="ltr"
+              >
+                <span class="h-2.5 w-2.5 rounded-full bg-[#e56b24]" />
+                <span>{{ brand.nameEn }}</span>
+              </div>
               <span
                 v-if="brand.hasDedicatedPage"
                 class="rounded-full bg-[#e56b24]/10 px-3 py-1 text-[11px] font-bold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"

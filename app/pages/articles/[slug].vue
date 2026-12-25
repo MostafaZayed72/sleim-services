@@ -154,7 +154,7 @@ useHead({
               هل تواجه عطلاً في جهازك المنزلي؟
             </h2>
             <p class="mt-2 text-sm text-slate-300">
-              تواصل مع {{ businessInfo.fullName }} الآن لحجز فني متخصص في نفس اليوم بضمان معتمد.
+              تواصل مع {{ businessInfo.fullName }} الآن لحجز فني متخصص في نفس اليوم بضمان مكتوب 6 شهور.
             </p>
           </div>
           <div class="flex flex-wrap gap-3">

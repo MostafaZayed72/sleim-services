@@ -45,6 +45,13 @@ import { businessInfo } from '~/data/business'
           >
             فيسبوك
           </a>
+          <span class="text-slate-300 dark:text-slate-700">|</span>
+          <NuxtLink
+            to="/privacy"
+            class="font-semibold text-slate-700 transition hover:text-[#e56b24] dark:text-slate-300 dark:hover:text-[#e8c652]"
+          >
+            سياسة الخصوصية
+          </NuxtLink>
         </div>
       </div>
 
@@ -59,7 +66,7 @@ import { businessInfo } from '~/data/business'
         class="mt-8 flex flex-col items-center justify-between gap-4 border-t border-slate-200/80 pt-6 text-xs text-slate-500 sm:flex-row dark:border-slate-800/80 dark:text-slate-400"
       >
         <p>
-          جميع الحقوق محفوظة © {{ new Date().getFullYear() }} {{ businessInfo.fullName }}
+          جميع الحقوق محفوظة © {{ new Date().getFullYear() }} {{ businessInfo.fullName }} — {{ businessInfo.area }}
         </p>
 
         <a
