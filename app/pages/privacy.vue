@@ -95,7 +95,10 @@ useHead({
               6. التواصل معنا
             </h2>
             <p class="mt-2">
-              لأي استفسار بخصوص سياسة الخصوصية أو خدمات الصيانة في {{ businessInfo.area }}، يمكنك التواصل معنا مباشرة على:
+              لأي استفسار بخصوص سياسة الخصوصية أو خدمات الصيانة في {{ businessInfo.area }}، يمكنك التواصل معنا مباشرة:
+            </p>
+            <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
+              العنوان: {{ businessInfo.address }} | البريد الإلكتروني: <span dir="ltr">{{ businessInfo.email }}</span> | ساعات العمل: {{ businessInfo.workingHours }}
             </p>
             <div class="mt-3 flex flex-wrap gap-3">
               <a

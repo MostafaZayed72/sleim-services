@@ -15,6 +15,9 @@ import { businessInfo } from '~/data/business'
             <p class="mt-1 max-w-md text-xs leading-relaxed text-slate-600 dark:text-slate-400">
               {{ businessInfo.tagline }}
             </p>
+            <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+              {{ businessInfo.address }} • <a :href="`mailto:${businessInfo.email}`" class="hover:underline" dir="ltr">{{ businessInfo.email }}</a>
+            </p>
           </div>
         </div>
 
