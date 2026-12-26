@@ -46,11 +46,12 @@ export const businessInfo = {
   email: 'info@sleim-services.com',
   workingHours: 'يومياً من 9:00 صباحاً حتى 11:00 مساءً',
   availability: 'خدمة عملاء وطوارئ يومياً على مدار الساعة',
-  facebookUrl: 'https://www.facebook.com/share/19zQogFCnp/',
+  facebookUrl: 'https://www.facebook.com/profile.php?id=100067686794986',
   facebookPages: [
-    { label: 'الصفحة الرئيسية على فيسبوك', url: 'https://www.facebook.com/share/19zQogFCnp/' },
-    { label: 'صفحة خدمات الصيانة السريعة', url: 'https://www.facebook.com/share/1eDtPNE5KE/' },
-    { label: 'صفحة العروض والتغطية الميدانية', url: 'https://www.facebook.com/share/1DkFJ9C6vc/' },
+    {
+      label: 'الصفحة الرسمية على فيسبوك',
+      url: 'https://www.facebook.com/profile.php?id=100067686794986',
+    },
   ],
   phones: [
     {
