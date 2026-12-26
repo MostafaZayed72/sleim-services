@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { businessInfo } from '~/data/business'
+import { GADS_CONVERSIONS, trackGoogleAdsConversion } from '~/plugins/gtag.client'
 
 const form = reactive({
   name: '',
@@ -28,6 +29,7 @@ function submitToWhatsapp() {
     form.notes ? `• وصف العطل: ${form.notes}` : '',
   ].filter(Boolean)
 
+  trackGoogleAdsConversion(GADS_CONVERSIONS.whatsappOrLead)
   const message = encodeURIComponent(lines.join('\n'))
   window.open(`${businessInfo.phones[1].whatsapp}?text=${message}`, '_blank', 'noopener,noreferrer')
 }

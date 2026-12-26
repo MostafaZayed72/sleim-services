@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { serviceCategories, serviceCategoriesList } from '~/data/services'
 import { businessInfo } from '~/data/business'
+import { GADS_CONVERSIONS, trackGoogleAdsConversion } from '~/plugins/gtag.client'
 
 const route = useRoute()
 const slug = computed(() => String(route.params.slug || '').toLowerCase())
@@ -12,6 +13,7 @@ function requestCallback() {
   const msg = encodeURIComponent(
     `السلام عليكم، أرجو معاودة الاتصال بي بخصوص ${service.value?.nameAr || 'صيانة جهاز منزلي'} على الرقم: ${phone}`
   )
+  trackGoogleAdsConversion(GADS_CONVERSIONS.whatsappOrLead)
   window.open(`${businessInfo.phones[1].whatsapp}?text=${msg}`, '_blank', 'noopener,noreferrer')
   callbackPhone.value = ''
 }

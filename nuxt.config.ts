@@ -53,6 +53,15 @@ export default defineNuxtConfig({
       link: [
         { rel: 'icon', type: 'image/jpeg', href: '/images/logo.jpg' },
       ],
+      script: [
+        {
+          src: 'https://www.googletagmanager.com/gtag/js?id=AW-18205001366',
+          async: true,
+        },
+        {
+          innerHTML: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-18205001366');`,
+        },
+      ],
     },
   },
 })
