@@ -1,4 +1,4 @@
-﻿<script setup lang="ts">
+<script setup lang="ts">
 interface Props {
   size?: 'sm' | 'md' | 'lg' | 'xl'
   decorative?: boolean

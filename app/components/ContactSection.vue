@@ -1,4 +1,4 @@
-﻿<script setup lang="ts">
+<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const form = reactive({
