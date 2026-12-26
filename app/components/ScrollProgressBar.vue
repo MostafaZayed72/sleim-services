@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const progress = ref(0)
 
 function updateProgress() {
@@ -26,7 +26,7 @@ onUnmounted(() => {
     class="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[3px] bg-transparent"
   >
     <div
-      class="h-full bg-gradient-to-l from-[#e56b24] via-[#e8c652] to-[#0858a6] shadow-[0_0_10px_rgba(229,107,36,0.65)] transition-[width] duration-75 ease-out"
+      class="h-full bg-gradient-to-l from-[#0d9488] via-[#2dd4bf] to-[#0284c7] shadow-[0_0_10px_rgba(229,107,36,0.65)] transition-[width] duration-75 ease-out"
       :style="{ width: `${progress}%` }"
     />
   </div>

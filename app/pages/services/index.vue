@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { serviceCategoriesList } from '~/data/services'
 import { businessInfo } from '~/data/business'
 
@@ -29,7 +29,7 @@ useHead({
         class="mb-8 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400"
         aria-label="مسار التنقل"
       >
-        <NuxtLink to="/" class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]">
+        <NuxtLink to="/" class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]">
           الرئيسية
         </NuxtLink>
         <span>/</span>
@@ -39,7 +39,7 @@ useHead({
       <!-- Header -->
       <div class="mx-auto max-w-3xl text-center">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           خدمات الصيانة المنزلية
         </span>
@@ -57,7 +57,7 @@ useHead({
           v-for="cat in serviceCategoriesList"
           :key="cat.slug"
           :to="`/services/${cat.slug}`"
-          class="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e56b24]/60 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/80"
+          class="group flex flex-col overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0d9488]/60 hover:shadow-xl dark:border-slate-800 dark:bg-slate-900/80"
         >
           <div class="relative aspect-[16/10] w-full overflow-hidden bg-slate-200 dark:bg-slate-800">
             <img
@@ -68,7 +68,7 @@ useHead({
             />
             <div class="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent" />
             <span
-              class="absolute bottom-3 right-3 rounded-full bg-[#e56b24] px-3 py-1 text-[11px] font-bold text-white"
+              class="absolute bottom-3 right-3 rounded-full bg-[#0d9488] px-3 py-1 text-[11px] font-bold text-white"
             >
               {{ cat.badge }}
             </span>
@@ -76,7 +76,7 @@ useHead({
 
           <div class="flex flex-1 flex-col justify-between p-6">
             <div>
-              <h2 class="text-xl font-bold text-slate-900 group-hover:text-[#e56b24] dark:text-white dark:group-hover:text-[#e8c652]">
+              <h2 class="text-xl font-bold text-slate-900 group-hover:text-[#0d9488] dark:text-white dark:group-hover:text-[#2dd4bf]">
                 {{ cat.nameAr }}
               </h2>
               <p class="mt-2.5 line-clamp-2 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
@@ -84,7 +84,7 @@ useHead({
               </p>
             </div>
 
-            <div class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0858a6] dark:text-[#e8c652]">
+            <div class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0284c7] dark:text-[#2dd4bf]">
               <span>عرض التفاصيل وحجز فني</span>
               <span>←</span>
             </div>

@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 interface Props {
   size?: 'sm' | 'md' | 'lg' | 'xl'
   decorative?: boolean
@@ -22,17 +22,17 @@ const sizeClasses: Record<NonNullable<Props['size']>, string> = {
     <div
       v-if="decorative"
       aria-hidden="true"
-      class="absolute -inset-3 rounded-full bg-gradient-to-tr from-[#e56b24]/30 via-[#e8c652]/20 to-[#0858a6]/25 blur-xl dark:from-[#e56b24]/30 dark:via-[#e8c652]/15 dark:to-[#0858a6]/25"
+      class="absolute -inset-3 rounded-full bg-gradient-to-tr from-[#0d9488]/30 via-[#2dd4bf]/20 to-[#0284c7]/25 blur-xl dark:from-[#0d9488]/30 dark:via-[#2dd4bf]/15 dark:to-[#0284c7]/25"
     />
     <div
       :class="[
         sizeClasses[props.size],
-        'relative overflow-hidden rounded-full bg-[#e8c652] ring-[#e56b24]/85 shadow-lg shadow-slate-900/15 transition-all duration-300 dark:ring-[#e8c652]/90 dark:shadow-[#e56b24]/20',
+        'relative overflow-hidden rounded-full bg-[#2dd4bf] ring-[#0d9488]/85 shadow-lg shadow-slate-900/15 transition-all duration-300 dark:ring-[#2dd4bf]/90 dark:shadow-[#0d9488]/20',
       ]"
     >
       <img
         src="/images/logo.jpg"
-        alt="شعار شركة سليم لصيانة الأجهزة المنزلية - Sleim Services"
+        alt="شعار طلبي لصيانة الأجهزة المنزلية"
         class="h-full w-full scale-[1.06] rounded-full object-cover object-center"
         loading="eager"
       />

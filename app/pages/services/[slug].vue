@@ -86,7 +86,7 @@ const steps = [
   {
     num: '3',
     title: 'إصلاح فوري وضمان 6 شهور',
-    desc: 'يتم الإصلاح بالمنزل بقطع غيار أصلية مع تسليمك شهادة ضمان مكتوبة من شركة سليم.',
+    desc: 'يتم الإصلاح بالمنزل بقطع غيار أصلية مع تسليمك شهادة ضمان مكتوبة من طلبي.',
   },
 ]
 </script>
@@ -98,7 +98,7 @@ const steps = [
       class="relative overflow-hidden border-b border-slate-200/80 bg-gradient-to-b from-slate-900 via-navy-900 to-navy-950 py-14 text-white sm:py-20 dark:border-slate-800"
     >
       <div
-        class="pointer-events-none absolute -top-24 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#e56b24]/15 blur-3xl"
+        class="pointer-events-none absolute -top-24 left-1/2 h-80 w-80 -translate-x-1/2 rounded-full bg-[#0d9488]/15 blur-3xl"
       />
       <div class="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <!-- Breadcrumb -->
@@ -106,9 +106,9 @@ const steps = [
           class="mb-8 flex flex-wrap items-center gap-2 text-xs text-slate-300"
           aria-label="مسار التنقل"
         >
-          <NuxtLink to="/" class="transition hover:text-[#e8c652]">الرئيسية</NuxtLink>
+          <NuxtLink to="/" class="transition hover:text-[#2dd4bf]">الرئيسية</NuxtLink>
           <span>/</span>
-          <NuxtLink to="/services" class="transition hover:text-[#e8c652]">أقسام الصيانة</NuxtLink>
+          <NuxtLink to="/services" class="transition hover:text-[#2dd4bf]">أقسام الصيانة</NuxtLink>
           <span>/</span>
           <span class="font-semibold text-white">{{ service.nameAr }}</span>
         </nav>
@@ -118,15 +118,15 @@ const steps = [
             <div class="flex flex-wrap items-center gap-3">
               <BrandLogo size="sm" />
               <span
-                class="inline-flex items-center gap-2 rounded-full border border-[#e8c652]/35 bg-[#e8c652]/10 px-4 py-1.5 text-xs font-semibold text-[#e8c652]"
+                class="inline-flex items-center gap-2 rounded-full border border-[#2dd4bf]/35 bg-[#2dd4bf]/10 px-4 py-1.5 text-xs font-semibold text-[#2dd4bf]"
               >
-                شركة سليم • {{ service.badge }}
+                طلبي • {{ service.badge }}
               </span>
             </div>
 
             <h1 class="mt-6 text-3xl font-extrabold leading-tight sm:text-5xl">
               {{ service.heroTitle }}
-              <span class="mt-1 block text-[#e8c652]">{{ service.heroHighlight }}</span>
+              <span class="mt-1 block text-[#2dd4bf]">{{ service.heroHighlight }}</span>
             </h1>
 
             <p class="mt-5 max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg">
@@ -144,7 +144,7 @@ const steps = [
             <div class="mt-7 flex flex-col gap-3.5 sm:flex-row sm:items-center">
               <a
                 :href="businessInfo.phones[0].tel"
-                class="inline-flex items-center justify-center gap-3 rounded-2xl bg-[#e56b24] px-7 py-4 text-base font-extrabold text-white shadow-xl shadow-[#e56b24]/30 transition hover:scale-[1.02] hover:bg-[#d15c18]"
+                class="inline-flex items-center justify-center gap-3 rounded-2xl bg-[#0d9488] px-7 py-4 text-base font-extrabold text-white shadow-xl shadow-[#0d9488]/30 transition hover:scale-[1.02] hover:bg-[#0f766e]"
               >
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -207,7 +207,7 @@ const steps = [
                 :key="fault"
                 class="flex items-start gap-3 rounded-2xl border border-slate-200 bg-white p-4 text-sm font-medium text-slate-800 shadow-xs dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-200"
               >
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#e56b24] text-xs font-bold text-white">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0d9488] text-xs font-bold text-white">
                   ✓
                 </span>
                 <span>{{ fault }}</span>
@@ -228,7 +228,7 @@ const steps = [
                 :key="check.title"
                 class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900/80"
               >
-                <h3 class="text-base font-bold text-[#0858a6] dark:text-[#e8c652]">
+                <h3 class="text-base font-bold text-[#0284c7] dark:text-[#2dd4bf]">
                   {{ check.title }}
                 </h3>
                 <p class="mt-1.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -253,7 +253,7 @@ const steps = [
             :key="step.num"
             class="rounded-3xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900/80"
           >
-            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#e56b24] text-sm font-bold text-white">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-[#0d9488] text-sm font-bold text-white">
               {{ step.num }}
             </span>
             <h3 class="mt-4 text-lg font-bold text-slate-900 dark:text-white">{{ step.title }}</h3>
@@ -281,7 +281,7 @@ const steps = [
               @click="toggleFaq(idx)"
             >
               <span>{{ faq.question }}</span>
-              <span class="text-[#e56b24]">{{ openFaqIndex === idx ? '−' : '+' }}</span>
+              <span class="text-[#0d9488]">{{ openFaqIndex === idx ? '−' : '+' }}</span>
             </button>
             <div
               v-if="openFaqIndex === idx"
@@ -301,7 +301,7 @@ const steps = [
           <h2 class="text-xl font-bold text-slate-900 sm:text-2xl dark:text-white">
             أقسام صيانة أخرى
           </h2>
-          <NuxtLink to="/services" class="text-sm font-bold text-[#0858a6] hover:text-[#e56b24] dark:text-[#e8c652]">
+          <NuxtLink to="/services" class="text-sm font-bold text-[#0284c7] hover:text-[#0d9488] dark:text-[#2dd4bf]">
             جميع الأقسام ←
           </NuxtLink>
         </div>
@@ -310,10 +310,10 @@ const steps = [
             v-for="other in otherServices"
             :key="other.slug"
             :to="`/services/${other.slug}`"
-            class="group overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 shadow-xs transition hover:-translate-y-1 hover:border-[#e56b24]/50 dark:border-slate-800 dark:bg-slate-900"
+            class="group overflow-hidden rounded-2xl border border-slate-200 bg-white p-4 shadow-xs transition hover:-translate-y-1 hover:border-[#0d9488]/50 dark:border-slate-800 dark:bg-slate-900"
           >
             <img :src="other.image" :alt="other.nameAr" class="aspect-[16/10] w-full rounded-xl object-cover" />
-            <h3 class="mt-3 text-base font-bold text-slate-900 group-hover:text-[#e56b24] dark:text-white">
+            <h3 class="mt-3 text-base font-bold text-slate-900 group-hover:text-[#0d9488] dark:text-white">
               {{ other.nameAr }}
             </h3>
           </NuxtLink>

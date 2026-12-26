@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const { services } = useSiteContent()
 
 const fallbackSlugs: Record<string, string> = {
@@ -21,7 +21,7 @@ function getServiceLink(service: any) {
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           خدمات الصيانة
         </span>
@@ -38,7 +38,7 @@ function getServiceLink(service: any) {
           v-for="(service, index) in services"
           :key="service.id"
           :to="getServiceLink(service)"
-          class="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e56b24]/50 hover:shadow-xl hover:shadow-[#e56b24]/5 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-[#e8c652]/50"
+          class="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#0d9488]/50 hover:shadow-xl hover:shadow-[#0d9488]/5 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-[#2dd4bf]/50"
           data-aos="fade-up"
           :data-aos-delay="(index % 3) * 100"
         >
@@ -53,7 +53,7 @@ function getServiceLink(service: any) {
               class="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent"
             />
             <div
-              class="absolute bottom-3 right-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e56b24] text-white shadow-lg"
+              class="absolute bottom-3 right-3 flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0d9488] text-white shadow-lg"
             >
               <!-- Washing -->
               <svg
@@ -165,7 +165,7 @@ function getServiceLink(service: any) {
 
           <div class="flex flex-1 flex-col justify-between p-6">
             <div>
-              <h3 class="text-xl font-bold text-slate-900 transition group-hover:text-[#e56b24] dark:text-white dark:group-hover:text-[#e8c652]">
+              <h3 class="text-xl font-bold text-slate-900 transition group-hover:text-[#0d9488] dark:text-white dark:group-hover:text-[#2dd4bf]">
                 {{ service.title }}
               </h3>
               <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
@@ -173,7 +173,7 @@ function getServiceLink(service: any) {
               </p>
             </div>
 
-            <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#0858a6] dark:text-[#e8c652]">
+            <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#0284c7] dark:text-[#2dd4bf]">
               <span>تفاصيل القسم وحجز فني</span>
               <span>←</span>
             </div>
@@ -184,7 +184,7 @@ function getServiceLink(service: any) {
       <div class="mt-10 text-center" data-aos="fade-up">
         <NuxtLink
           to="/services"
-          class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-800 shadow-xs transition hover:border-[#e56b24] hover:text-[#e56b24] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-[#e8c652] dark:hover:text-[#e8c652]"
+          class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-800 shadow-xs transition hover:border-[#0d9488] hover:text-[#0d9488] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-[#2dd4bf] dark:hover:text-[#2dd4bf]"
         >
           <span>تصفح جميع أقسام الصيانة</span>
           <span>←</span>

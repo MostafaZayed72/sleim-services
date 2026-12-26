@@ -3,7 +3,7 @@ import { serviceCategoriesList } from '../../app/data/services'
 
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig()
-  const siteUrl = (config.public.siteUrl || 'https://sleimservices.com').replace(/\/$/, '')
+  const siteUrl = (config.public.siteUrl || 'https://www.talaby.net').replace(/\/$/, '')
   const today = getEgyptTodayDate()
 
   const staticRoutes = [

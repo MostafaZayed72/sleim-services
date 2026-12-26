@@ -1,30 +1,30 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const heroSlides = [
   {
     src: '/images/service-washing.jpg',
-    alt: 'صيانة الغسالات الأوتوماتيك في الإسكندرية - شركة سليم',
+    alt: 'صيانة الغسالات الأوتوماتيك في الإسكندرية - طلبي',
   },
   {
     src: '/images/service-fridge.jpg',
-    alt: 'صيانة الثلاجات والديب فريزر النوفروست - شركة سليم',
+    alt: 'صيانة الثلاجات والديب فريزر النوفروست - طلبي',
   },
   {
     src: '/images/service-ac.jpg',
-    alt: 'صيانة وشحن وتنظيف التكييفات - شركة سليم',
+    alt: 'صيانة وشحن وتنظيف التكييفات - طلبي',
   },
   {
     src: '/images/service-stove.jpg',
-    alt: 'صيانة البوتاجازات والأفران - شركة سليم',
+    alt: 'صيانة البوتاجازات والأفران - طلبي',
   },
   {
     src: '/images/service-dishwasher.jpg',
-    alt: 'صيانة غسالات الأطباق والميكروويف - شركة سليم',
+    alt: 'صيانة غسالات الأطباق والميكروويف - طلبي',
   },
   {
     src: '/images/service-electronics.jpg',
-    alt: 'إصلاح البوردات الإلكترونية للأجهزة المنزلية - شركة سليم',
+    alt: 'إصلاح البوردات الإلكترونية للأجهزة المنزلية - طلبي',
   },
 ]
 
@@ -76,11 +76,11 @@ onUnmounted(() => {
     <!-- Subtle Brand Ambient Glow -->
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute -top-24 right-1/4 h-80 w-80 rounded-full bg-[#e56b24]/15 blur-3xl"
+      class="pointer-events-none absolute -top-24 right-1/4 h-80 w-80 rounded-full bg-[#0d9488]/15 blur-3xl"
     />
     <div
       aria-hidden="true"
-      class="pointer-events-none absolute -bottom-24 left-1/4 h-80 w-80 rounded-full bg-[#0858a6]/20 blur-3xl"
+      class="pointer-events-none absolute -bottom-24 left-1/4 h-80 w-80 rounded-full bg-[#0284c7]/20 blur-3xl"
     />
 
     <div class="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -88,9 +88,9 @@ onUnmounted(() => {
         <!-- Text Content -->
         <div class="text-center lg:col-span-7 lg:text-right" data-aos="fade-up">
           <div
-            class="inline-flex items-center gap-2 rounded-full border border-[#e8c652]/40 bg-[#e8c652]/15 px-3.5 py-1 text-xs font-semibold text-[#e8c652] backdrop-blur-sm sm:px-4 sm:py-1.5 sm:text-sm"
+            class="inline-flex items-center gap-2 rounded-full border border-[#2dd4bf]/40 bg-[#2dd4bf]/15 px-3.5 py-1 text-xs font-semibold text-[#2dd4bf] backdrop-blur-sm sm:px-4 sm:py-1.5 sm:text-sm"
           >
-            <span class="h-2 w-2 animate-pulse rounded-full bg-[#e56b24]" />
+            <span class="h-2 w-2 animate-pulse rounded-full bg-[#0d9488]" />
             <span>{{ businessInfo.area }} • {{ businessInfo.availability }}</span>
           </div>
 
@@ -98,7 +98,7 @@ onUnmounted(() => {
             class="mt-4 text-3xl font-bold leading-snug text-white sm:mt-6 sm:text-5xl sm:leading-tight"
           >
             {{ businessInfo.name }}
-            <span class="block text-[#e8c652]">
+            <span class="block text-[#2dd4bf]">
               {{ businessInfo.subtitle }}
             </span>
           </h1>
@@ -116,7 +116,7 @@ onUnmounted(() => {
           <div class="mt-6 flex flex-wrap items-center justify-center gap-3 sm:mt-8 sm:gap-4 lg:justify-start">
             <a
               :href="businessInfo.phones[0].tel"
-              class="inline-flex items-center gap-2 rounded-2xl bg-[#e56b24] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#e56b24]/30 transition hover:-translate-y-0.5 hover:bg-[#d15c18] sm:gap-2.5 sm:px-6 sm:py-3.5 sm:text-base"
+              class="inline-flex items-center gap-2 rounded-2xl bg-[#0d9488] px-5 py-3 text-sm font-bold text-white shadow-lg shadow-[#0d9488]/30 transition hover:-translate-y-0.5 hover:bg-[#0f766e] sm:gap-2.5 sm:px-6 sm:py-3.5 sm:text-base"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -155,7 +155,7 @@ onUnmounted(() => {
               :key="item.label"
               class="rounded-2xl border border-white/15 bg-white/10 p-3 text-center backdrop-blur-md sm:p-3.5"
             >
-              <div class="text-sm font-bold text-[#e8c652] sm:text-lg">
+              <div class="text-sm font-bold text-[#2dd4bf] sm:text-lg">
                 {{ item.value }}
               </div>
               <div class="mt-0.5 text-[11px] text-slate-200 sm:text-xs">
@@ -172,7 +172,7 @@ onUnmounted(() => {
               type="button"
               :aria-label="`عرض الصورة ${idx + 1}`"
               class="h-1.5 rounded-full transition-all duration-300"
-              :class="activeSlide === idx ? 'w-7 bg-[#e56b24]' : 'w-2 bg-white/35 hover:bg-white/60'"
+              :class="activeSlide === idx ? 'w-7 bg-[#0d9488]' : 'w-2 bg-white/35 hover:bg-white/60'"
               @click="activeSlide = idx"
             />
           </div>
@@ -192,7 +192,7 @@ onUnmounted(() => {
               class="absolute -bottom-1 right-0 rounded-2xl border border-white/15 bg-navy-950/90 px-4 py-2.5 shadow-xl backdrop-blur-md sm:right-2"
             >
               <div class="flex items-center gap-2">
-                <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#e56b24]/20 text-[#e56b24]">
+                <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#0d9488]/20 text-[#0d9488]">
                   ✓
                 </span>
                 <div class="text-right">
@@ -207,7 +207,7 @@ onUnmounted(() => {
               class="absolute -top-1 left-0 rounded-2xl border border-white/15 bg-navy-950/90 px-4 py-2.5 shadow-xl backdrop-blur-md sm:left-2"
             >
               <div class="flex items-center gap-2">
-                <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#0858a6]/30 text-sky-300">
+                <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[#0284c7]/30 text-sky-300">
                   ★
                 </span>
                 <div class="text-right">

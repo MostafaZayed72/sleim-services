@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const progress = ref(0)
 const isVisible = ref(false)
 
@@ -48,7 +48,7 @@ onUnmounted(() => {
       type="button"
       aria-label="العودة إلى أعلى الصفحة"
       title="العودة للأعلى"
-      class="group fixed right-5 bottom-5 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-white/90 text-slate-800 shadow-xl shadow-slate-900/15 backdrop-blur-md transition hover:-translate-y-1 hover:text-[#e56b24] dark:bg-navy-900/90 dark:text-slate-100 dark:shadow-black/40 dark:hover:text-[#e8c652]"
+      class="group fixed right-5 bottom-5 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-white/90 text-slate-800 shadow-xl shadow-slate-900/15 backdrop-blur-md transition hover:-translate-y-1 hover:text-[#0d9488] dark:bg-navy-900/90 dark:text-slate-100 dark:shadow-black/40 dark:hover:text-[#2dd4bf]"
       @click="scrollToTop"
     >
       <!-- Circular Progress SVG -->
@@ -74,7 +74,7 @@ onUnmounted(() => {
           stroke="currentColor"
           stroke-width="3"
           stroke-linecap="round"
-          class="text-[#e56b24] transition-[stroke-dashoffset] duration-75 ease-out dark:text-[#e8c652]"
+          class="text-[#0d9488] transition-[stroke-dashoffset] duration-75 ease-out dark:text-[#2dd4bf]"
           :stroke-dasharray="circumference"
           :stroke-dashoffset="dashOffset"
         />

@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const form = reactive({
@@ -41,7 +41,7 @@ function submitToWhatsapp() {
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           تواصل وحجز فوري
         </span>
@@ -61,7 +61,7 @@ function submitToWhatsapp() {
             :key="phone.display"
             class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900/80"
           >
-            <div class="text-xs font-semibold text-[#e56b24] dark:text-[#e8c652]">
+            <div class="text-xs font-semibold text-[#0d9488] dark:text-[#2dd4bf]">
               {{ phone.label }}
             </div>
             <div
@@ -73,7 +73,7 @@ function submitToWhatsapp() {
             <div class="mt-4 flex flex-wrap gap-3">
               <a
                 :href="phone.tel"
-                class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#e56b24] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#d15c18]"
+                class="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#0d9488] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#0f766e]"
               >
                 اتصال مباشر
               </a>
@@ -90,10 +90,11 @@ function submitToWhatsapp() {
 
           <!-- Facebook Card -->
           <a
+            v-if="businessInfo.facebookUrl"
             :href="businessInfo.facebookUrl"
             target="_blank"
             rel="noopener noreferrer"
-            class="flex items-center justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0858a6]/50 dark:border-slate-800 dark:bg-slate-900/80 dark:hover:border-sky-400/50"
+            class="flex items-center justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0284c7]/50 dark:border-slate-800 dark:bg-slate-900/80 dark:hover:border-sky-400/50"
           >
             <div>
               <div class="text-sm font-bold text-slate-900 dark:text-white">
@@ -104,7 +105,7 @@ function submitToWhatsapp() {
               </div>
             </div>
             <span
-              class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0858a6]/10 text-[#0858a6] dark:text-sky-400"
+              class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#0284c7]/10 text-[#0284c7] dark:text-sky-400"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -143,7 +144,7 @@ function submitToWhatsapp() {
                 v-model="form.name"
                 type="text"
                 placeholder="مثال: أحمد محمد"
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
             </div>
 
@@ -157,7 +158,7 @@ function submitToWhatsapp() {
                 type="tel"
                 dir="ltr"
                 placeholder="01xxxxxxxxx"
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-right text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-right text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
             </div>
 
@@ -168,7 +169,7 @@ function submitToWhatsapp() {
               <select
                 id="appliance-type"
                 v-model="form.appliance"
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               >
                 <option v-for="option in applianceOptions" :key="option" :value="option">
                   {{ option }}
@@ -185,7 +186,7 @@ function submitToWhatsapp() {
                 v-model="form.location"
                 type="text"
                 placeholder="مثال: سموحة / سيدي بشر / ميامي / العجمي..."
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
             </div>
 
@@ -198,14 +199,14 @@ function submitToWhatsapp() {
                 v-model="form.notes"
                 rows="3"
                 placeholder="اكتب وصفاً مختصراً للمشكلة أو كود العطل الظاهر على الشاشة..."
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
             </div>
 
             <div class="sm:col-span-2">
               <button
                 type="submit"
-                class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#e56b24] px-6 py-3.5 text-base font-bold text-white shadow-md shadow-[#e56b24]/25 transition hover:bg-[#d15c18]"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#0d9488] px-6 py-3.5 text-base font-bold text-white shadow-md shadow-[#0d9488]/25 transition hover:bg-[#0f766e]"
               >
                 <span>إرسال البلاغ عبر واتساب الآن</span>
               </button>

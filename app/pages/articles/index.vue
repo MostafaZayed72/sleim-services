@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const { articles: publishedArticles } = useSiteContent()
@@ -53,7 +53,7 @@ const filteredArticles = computed(() => {
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <!-- Breadcrumb -->
       <nav class="mb-8 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400" aria-label="مسار التنقل">
-        <NuxtLink to="/" class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]">
+        <NuxtLink to="/" class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]">
           الرئيسية
         </NuxtLink>
         <span>/</span>
@@ -63,7 +63,7 @@ const filteredArticles = computed(() => {
       <!-- Header -->
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           المدونة والمقالات
         </span>
@@ -84,8 +84,8 @@ const filteredArticles = computed(() => {
           class="rounded-full px-4 py-2 text-sm font-medium transition"
           :class="
             selectedCategory === cat
-              ? 'bg-[#e56b24] font-bold text-white shadow-sm shadow-[#e56b24]/25'
-              : 'border border-slate-200 bg-white text-slate-700 hover:border-[#e56b24]/50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+              ? 'bg-[#0d9488] font-bold text-white shadow-sm shadow-[#0d9488]/25'
+              : 'border border-slate-200 bg-white text-slate-700 hover:border-[#0d9488]/50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
           "
           @click="selectedCategory = cat"
         >
@@ -115,7 +115,7 @@ const filteredArticles = computed(() => {
             <div>
               <div class="flex items-center justify-between gap-2 text-xs">
                 <span
-                  class="rounded-full bg-[#e56b24]/10 px-3 py-1 font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+                  class="rounded-full bg-[#0d9488]/10 px-3 py-1 font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
                 >
                   {{ article.category }}
                 </span>
@@ -125,7 +125,7 @@ const filteredArticles = computed(() => {
               </div>
 
               <h2 class="mt-4 text-lg font-bold leading-snug text-slate-900 dark:text-white">
-                <NuxtLink :to="`/articles/${article.slug}`" class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]">
+                <NuxtLink :to="`/articles/${article.slug}`" class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]">
                   {{ article.title }}
                 </NuxtLink>
               </h2>
@@ -136,7 +136,7 @@ const filteredArticles = computed(() => {
 
             <NuxtLink
               :to="`/articles/${article.slug}`"
-              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0858a6] transition hover:text-[#e56b24] dark:text-[#e8c652]"
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0284c7] transition hover:text-[#0d9488] dark:text-[#2dd4bf]"
             >
               <span>اقرأ المقال كاملاً</span>
               <span>←</span>

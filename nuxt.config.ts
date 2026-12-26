@@ -18,7 +18,7 @@ export default defineNuxtConfig({
     adminPassword: process.env.ADMIN_PASSWORD || '123456',
     adminSessionSecret: process.env.ADMIN_SESSION_SECRET || '',
     public: {
-      siteUrl: process.env.SITE_URL || 'https://sleim.vercel.app',
+      siteUrl: process.env.SITE_URL || 'https://www.talaby.net',
     },
   },
 
@@ -40,14 +40,14 @@ export default defineNuxtConfig({
         lang: 'ar',
         dir: 'rtl',
       },
-      title: 'شركة سليم لصيانة الأجهزة المنزلية | Sleim Services',
+      title: 'طلبي لصيانة الأجهزة المنزلية | Talaby Services',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
           content:
-            'شركة سليم لصيانة الأجهزة المنزلية (Sleim Services) — مركز صيانة مستقل متخصص في صيانة الغسالات، الثلاجات، الديب فريزر، التكييفات، البوتاجازات، والميكروويف في الإسكندرية وجميع المحافظات.',
+            'طلبي لصيانة الأجهزة المنزلية — مركز صيانة مستقل متخصص في صيانة الغسالات، الثلاجات، الديب فريزر، التكييفات، البوتاجازات، والميكروويف بالمنزل في الإسكندرية والدلتا.',
         },
       ],
       link: [

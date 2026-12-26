@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 interface Props {
   modelValue: string
   label?: string
@@ -70,7 +70,7 @@ async function handleFileChange(event: Event) {
           <button
             type="button"
             :disabled="uploading"
-            class="inline-flex items-center gap-2 rounded-xl bg-[#0858a6] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#064585] disabled:opacity-60"
+            class="inline-flex items-center gap-2 rounded-xl bg-[#0284c7] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0369a1] disabled:opacity-60"
             @click="fileInput?.click()"
           >
             <span v-if="uploading">جاري رفع الصورة...</span>
@@ -87,7 +87,7 @@ async function handleFileChange(event: Event) {
           type="text"
           dir="ltr"
           placeholder="https://... أو /images/..."
-          class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-left text-xs text-slate-900 outline-none transition focus:border-[#e56b24] dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+          class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3 py-2 text-left text-xs text-slate-900 outline-none transition focus:border-[#0d9488] dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           @input="emit('update:modelValue', ($event.target as HTMLInputElement).value)"
         />
       </div>

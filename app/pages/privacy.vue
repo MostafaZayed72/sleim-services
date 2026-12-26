@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const config = useRuntimeConfig()
@@ -6,9 +6,9 @@ const requestUrl = useRequestURL()
 const siteOrigin = requestUrl.origin || config.public.siteUrl
 
 useSeoMeta({
-  title: 'سياسة الخصوصية وشروط الخدمة | شركة سليم لصيانة الأجهزة المنزلية',
+  title: 'سياسة الخصوصية وشروط الخدمة | طلبي لصيانة الأجهزة المنزلية',
   description:
-    'تعرف على سياسة الخصوصية وحماية البيانات وشروط تقديم خدمات الصيانة المستقلة لدى شركة سليم لصيانة الأجهزة المنزلية في الإسكندرية وجميع المحافظات.',
+    'تعرف على سياسة الخصوصية وحماية البيانات وشروط تقديم خدمات الصيانة المستقلة لدى طلبي لصيانة الأجهزة المنزلية في الإسكندرية وجميع المحافظات.',
   ogSiteName: businessInfo.fullName,
   ogLocale: 'ar_AR',
   ogType: 'website',
@@ -27,7 +27,7 @@ useHead({
         class="mb-8 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400"
         aria-label="مسار التنقل"
       >
-        <NuxtLink to="/" class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]">
+        <NuxtLink to="/" class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]">
           الرئيسية
         </NuxtLink>
         <span>/</span>
@@ -86,7 +86,7 @@ useHead({
               5. الضمان وشفافية الأسعار
             </h2>
             <p class="mt-2">
-              يتم إبلاغ العميل بتكلفة الفحص والإصلاح وقطع الغيار بوضوح قبل البدء في العمل، وتُسلّم شهادة ضمان مكتوبة من شركة سليم لمدة 6 شهور على أعمال الصيانة وقطع الغيار المستبدلة.
+              يتم إبلاغ العميل بتكلفة الفحص والإصلاح وقطع الغيار بوضوح قبل البدء في العمل، وتُسلّم شهادة ضمان مكتوبة من طلبي لمدة 6 شهور على أعمال الصيانة وقطع الغيار المستبدلة.
             </p>
           </section>
 
@@ -98,13 +98,13 @@ useHead({
               لأي استفسار بخصوص سياسة الخصوصية أو خدمات الصيانة في {{ businessInfo.area }}، يمكنك التواصل معنا مباشرة:
             </p>
             <p class="mt-2 text-xs text-slate-500 dark:text-slate-400">
-              العنوان: {{ businessInfo.address }} | سجل تجاري: <span dir="ltr">{{ businessInfo.commercialRegister }}</span> | رقم التسجيل الضريبي: <span dir="ltr">{{ businessInfo.taxNumber }}</span> | البريد الإلكتروني: <span dir="ltr">{{ businessInfo.email }}</span> | ساعات العمل: {{ businessInfo.workingHours }}
+              العنوان: {{ businessInfo.address }} | البريد الإلكتروني: <span dir="ltr">{{ businessInfo.email }}</span> | ساعات العمل: {{ businessInfo.workingHours }}
             </p>
             <div class="mt-3 flex flex-wrap gap-3">
               <a
                 :href="businessInfo.phones[0].tel"
                 dir="ltr"
-                class="rounded-xl bg-[#e56b24] px-4 py-2 text-xs font-bold text-white"
+                class="rounded-xl bg-[#0d9488] px-4 py-2 text-xs font-bold text-white"
               >
                 {{ businessInfo.phones[0].display }}
               </a>

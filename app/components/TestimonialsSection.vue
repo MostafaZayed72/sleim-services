@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const { testimonials } = useSiteContent()
 
 const topRowReviews = computed(() => {
@@ -23,7 +23,7 @@ const bottomRowReviews = computed(() => {
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           آراء عملائنا
         </span>
@@ -55,11 +55,11 @@ const bottomRowReviews = computed(() => {
             v-for="(review, idx) in [...topRowReviews, ...topRowReviews]"
             :key="`row1-${review.id}-${idx}`"
             dir="rtl"
-            class="flex w-[310px] shrink-0 flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#e56b24]/50 sm:w-[370px] dark:border-slate-800 dark:bg-slate-900/85"
+            class="flex w-[310px] shrink-0 flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0d9488]/50 sm:w-[370px] dark:border-slate-800 dark:bg-slate-900/85"
           >
             <div>
               <div class="flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1 text-[#e8c652]" aria-label="تقييم ٥ من ٥">
+                <div class="flex items-center gap-1 text-[#2dd4bf]" aria-label="تقييم ٥ من ٥">
                   <svg
                     v-for="star in review.rating"
                     :key="star"
@@ -72,7 +72,7 @@ const bottomRowReviews = computed(() => {
                     />
                   </svg>
                 </div>
-                <span class="rounded-full bg-[#0858a6]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#0858a6] dark:bg-sky-500/15 dark:text-sky-300">
+                <span class="rounded-full bg-[#0284c7]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#0284c7] dark:bg-sky-500/15 dark:text-sky-300">
                   عميل موثق
                 </span>
               </div>
@@ -94,7 +94,7 @@ const bottomRowReviews = computed(() => {
                 </div>
               </div>
               <span
-                class="rounded-full bg-[#e56b24]/10 px-3 py-1 text-xs font-medium text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+                class="rounded-full bg-[#0d9488]/10 px-3 py-1 text-xs font-medium text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
               >
                 {{ review.service }}
               </span>
@@ -110,11 +110,11 @@ const bottomRowReviews = computed(() => {
             v-for="(review, idx) in [...bottomRowReviews, ...bottomRowReviews]"
             :key="`row2-${review.id}-${idx}`"
             dir="rtl"
-            class="flex w-[310px] shrink-0 flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0858a6]/50 sm:w-[370px] dark:border-slate-800 dark:bg-slate-900/85"
+            class="flex w-[310px] shrink-0 flex-col justify-between rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-[#0284c7]/50 sm:w-[370px] dark:border-slate-800 dark:bg-slate-900/85"
           >
             <div>
               <div class="flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1 text-[#e8c652]" aria-label="تقييم ٥ من ٥">
+                <div class="flex items-center gap-1 text-[#2dd4bf]" aria-label="تقييم ٥ من ٥">
                   <svg
                     v-for="star in review.rating"
                     :key="star"
@@ -127,7 +127,7 @@ const bottomRowReviews = computed(() => {
                     />
                   </svg>
                 </div>
-                <span class="rounded-full bg-[#0858a6]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#0858a6] dark:bg-sky-500/15 dark:text-sky-300">
+                <span class="rounded-full bg-[#0284c7]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#0284c7] dark:bg-sky-500/15 dark:text-sky-300">
                   عميل موثق
                 </span>
               </div>
@@ -149,7 +149,7 @@ const bottomRowReviews = computed(() => {
                 </div>
               </div>
               <span
-                class="rounded-full bg-[#e56b24]/10 px-3 py-1 text-xs font-medium text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+                class="rounded-full bg-[#0d9488]/10 px-3 py-1 text-xs font-medium text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
               >
                 {{ review.service }}
               </span>

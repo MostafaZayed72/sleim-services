@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const config = useRuntimeConfig()
@@ -8,7 +8,7 @@ const siteOrigin = requestUrl.origin || config.public.siteUrl
 useSeoMeta({
   title: `من نحن | ${businessInfo.fullName}`,
   description:
-    'تعرف على شركة سليم لصيانة الأجهزة المنزلية (سليم سيرفس) — مركز صيانة مستقل مسجل رسمياً متخصص في صيانة الغسالات والثلاجات والتكييفات والأجهزة المنزلية.',
+    'تعرف على منصة طلبي لصيانة الأجهزة المنزلية — مركز صيانة مستقل متخصص في صيانة الغسالات والثلاجات والتكييفات والأجهزة المنزلية بالمنزل.',
   ogSiteName: businessInfo.fullName,
   ogLocale: 'ar_AR',
   ogType: 'website',
@@ -27,7 +27,7 @@ useHead({
         class="mb-8 flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400"
         aria-label="مسار التنقل"
       >
-        <NuxtLink to="/" class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]">
+        <NuxtLink to="/" class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]">
           الرئيسية
         </NuxtLink>
         <span>/</span>
@@ -55,28 +55,22 @@ useHead({
           </p>
 
           <div
-            class="rounded-2xl border border-[#e56b24]/30 bg-[#e56b24]/5 p-4 text-xs leading-relaxed text-slate-800 sm:text-sm dark:border-[#e8c652]/25 dark:bg-[#e8c652]/5 dark:text-slate-200"
+            class="rounded-2xl border border-[#0d9488]/30 bg-[#0d9488]/5 p-4 text-xs leading-relaxed text-slate-800 sm:text-sm dark:border-[#2dd4bf]/25 dark:bg-[#2dd4bf]/5 dark:text-slate-200"
           >
             {{ businessInfo.disclaimer }}
           </div>
 
           <section>
             <h2 class="text-lg font-bold text-slate-900 dark:text-white">
-              البيانات القانونية والرسمية للنشاط
+              بيانات التواصل والخدمة
             </h2>
             <ul class="mt-3 grid gap-3 sm:grid-cols-2">
               <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-950/60">
-                <div class="text-slate-500 dark:text-slate-400">الاسم التجاري</div>
-                <div class="mt-1 font-bold text-slate-900 dark:text-white">سليم سيرفس — شركة سليم لصيانة الأجهزة المنزلية (الموقع الرسمي: talaby.net)</div>
+                <div class="text-slate-500 dark:text-slate-400">الاسم والموقع الرسمي</div>
+                <div class="mt-1 font-bold text-slate-900 dark:text-white">طلبي لصيانة الأجهزة المنزلية (talaby.net)</div>
               </li>
               <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-950/60">
-                <div class="text-slate-500 dark:text-slate-400">السجل التجاري والبطاقة الضريبية</div>
-                <div class="mt-1 font-bold text-slate-900 dark:text-white" dir="ltr">
-                  CR: {{ businessInfo.commercialRegister }} | Tax ID: {{ businessInfo.taxNumber }}
-                </div>
-              </li>
-              <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs sm:col-span-2 dark:border-slate-800 dark:bg-slate-950/60">
-                <div class="text-slate-500 dark:text-slate-400">العنوان الرسمي المسجل</div>
+                <div class="text-slate-500 dark:text-slate-400">نطاق التغطية</div>
                 <div class="mt-1 font-bold text-slate-900 dark:text-white">{{ businessInfo.address }}</div>
               </li>
               <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-950/60">
@@ -102,7 +96,7 @@ useHead({
           <div class="flex flex-wrap gap-3 pt-2">
             <a
               :href="businessInfo.phones[0].tel"
-              class="inline-flex items-center gap-2 rounded-xl bg-[#e56b24] px-5 py-3 text-xs font-bold text-white"
+              class="inline-flex items-center gap-2 rounded-xl bg-[#0d9488] px-5 py-3 text-xs font-bold text-white"
             >
               <span>اتصل الآن:</span>
               <span dir="ltr">{{ businessInfo.phones[0].display }}</span>

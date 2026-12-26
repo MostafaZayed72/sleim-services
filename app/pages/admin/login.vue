@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 useSeoMeta({
   title: 'تسجيل دخول لوحة التحكم | شركة سليم',
 })
@@ -68,7 +68,7 @@ async function handleLogin() {
             required
             dir="ltr"
             placeholder="admin"
-            class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-left text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-left text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           />
         </div>
 
@@ -83,7 +83,7 @@ async function handleLogin() {
             required
             dir="ltr"
             placeholder="••••••••"
-            class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-left text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+            class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-left text-sm text-slate-900 outline-none transition focus:border-[#0d9488] focus:ring-2 focus:ring-[#0d9488]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
           />
         </div>
 
@@ -97,7 +97,7 @@ async function handleLogin() {
         <button
           type="submit"
           :disabled="loading"
-          class="w-full rounded-2xl bg-[#e56b24] px-5 py-3 text-sm font-bold text-white shadow-md shadow-[#e56b24]/25 transition hover:bg-[#d15c18] disabled:opacity-60"
+          class="w-full rounded-2xl bg-[#0d9488] px-5 py-3 text-sm font-bold text-white shadow-md shadow-[#0d9488]/25 transition hover:bg-[#0f766e] disabled:opacity-60"
         >
           <span v-if="loading">جاري التحقق...</span>
           <span v-else>دخول إلى لوحة التحكم</span>

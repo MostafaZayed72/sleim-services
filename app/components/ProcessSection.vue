@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 </script>
 
@@ -7,7 +7,7 @@ import { businessInfo } from '~/data/business'
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           آلية العمل
         </span>
@@ -29,7 +29,7 @@ import { businessInfo } from '~/data/business'
         >
           <div class="flex items-center justify-between">
             <span
-              class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#e56b24] text-base font-bold text-white shadow-sm shadow-[#e56b24]/25"
+              class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#0d9488] text-base font-bold text-white shadow-sm shadow-[#0d9488]/25"
             >
               {{ item.step }}
             </span>

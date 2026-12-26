@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 </script>
 
@@ -11,9 +11,9 @@ import { businessInfo } from '~/data/business'
       <!-- 3 Pillars -->
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
-          لماذا شركة سليم؟
+          لماذا طلبي؟
         </span>
         <h2 class="mt-4 text-3xl font-bold text-slate-900 sm:text-4xl dark:text-white">
           ثلاث ركائز نلتزم بها في كل زيارة صيانة
@@ -29,7 +29,7 @@ import { businessInfo } from '~/data/business'
           :data-aos-delay="idx * 100"
         >
           <div
-            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#e56b24]/15 text-xl font-bold text-[#e56b24] ring-2 ring-[#e56b24]/30 dark:bg-[#e8c652]/15 dark:text-[#e8c652] dark:ring-[#e8c652]/30"
+            class="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#0d9488]/15 text-xl font-bold text-[#0d9488] ring-2 ring-[#0d9488]/30 dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf] dark:ring-[#2dd4bf]/30"
           >
             {{ idx + 1 }}
           </div>
@@ -44,13 +44,13 @@ import { businessInfo } from '~/data/business'
 
       <!-- Appliances Covered + Independent Disclaimer Banner -->
       <div
-        class="mt-12 overflow-hidden rounded-3xl border border-[#0858a6]/30 bg-gradient-to-l from-navy-900 to-slate-900 p-8 text-white shadow-xl sm:p-10 dark:border-[#e8c652]/25 dark:from-navy-900 dark:to-slate-950"
+        class="mt-12 overflow-hidden rounded-3xl border border-[#0284c7]/30 bg-gradient-to-l from-navy-900 to-slate-900 p-8 text-white shadow-xl sm:p-10 dark:border-[#2dd4bf]/25 dark:from-navy-900 dark:to-slate-950"
         data-aos="fade-up"
       >
         <div class="grid items-center gap-8 lg:grid-cols-12">
           <div class="lg:col-span-8">
             <span
-              class="inline-block rounded-full bg-[#e8c652]/15 px-3.5 py-1 text-xs font-semibold text-[#e8c652]"
+              class="inline-block rounded-full bg-[#2dd4bf]/15 px-3.5 py-1 text-xs font-semibold text-[#2dd4bf]"
             >
               مركز صيانة مستقل • تغطية شاملة
             </span>
@@ -66,7 +66,7 @@ import { businessInfo } from '~/data/business'
                 :key="item"
                 class="flex items-center gap-2 text-sm text-slate-200"
               >
-                <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#e56b24] text-xs font-bold text-white">
+                <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#0d9488] text-xs font-bold text-white">
                   ✓
                 </span>
                 <span>{{ item }}</span>
@@ -79,7 +79,7 @@ import { businessInfo } from '~/data/business'
               :href="businessInfo.phones[1].whatsapp"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#e56b24] px-6 py-3.5 text-center text-sm font-bold text-white shadow-lg transition hover:bg-[#d15c18] lg:w-auto"
+              class="inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-[#0d9488] px-6 py-3.5 text-center text-sm font-bold text-white shadow-lg transition hover:bg-[#0f766e] lg:w-auto"
             >
               أرسل صورة العطل عبر واتساب
             </a>

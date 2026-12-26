@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 
 const mobileMenuOpen = ref(false)
@@ -26,7 +26,7 @@ function closeMenu() {
       <!-- Brand -->
       <NuxtLink
         to="/"
-        aria-label="شركة سليم لصيانة الأجهزة المنزلية"
+        aria-label="طلبي لصيانة الأجهزة المنزلية"
         class="flex items-center gap-3 focus:outline-none"
       >
         <BrandLogo size="md" />
@@ -34,7 +34,7 @@ function closeMenu() {
           <div class="text-sm font-bold text-slate-900 dark:text-white">
             {{ businessInfo.name }}
           </div>
-          <div class="text-xs font-medium text-[#e56b24] dark:text-[#e8c652]">
+          <div class="text-xs font-medium text-[#0d9488] dark:text-[#2dd4bf]">
             {{ businessInfo.subtitle }}
           </div>
         </div>
@@ -46,7 +46,7 @@ function closeMenu() {
           v-for="link in navLinks"
           :key="link.to"
           :to="link.to"
-          class="rounded-xl px-3.5 py-2 text-[15px] font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-[#e56b24] dark:text-slate-100 dark:hover:bg-white/10 dark:hover:text-[#e8c652]"
+          class="rounded-xl px-3.5 py-2 text-[15px] font-semibold text-slate-700 transition-colors hover:bg-slate-100 hover:text-[#0d9488] dark:text-slate-100 dark:hover:bg-white/10 dark:hover:text-[#2dd4bf]"
         >
           {{ link.label }}
         </NuxtLink>
@@ -56,7 +56,7 @@ function closeMenu() {
       <div class="flex items-center gap-2.5">
         <a
           :href="businessInfo.phones[0].tel"
-          class="hidden items-center gap-2 rounded-xl bg-[#e56b24] px-4 py-2.5 text-[15px] font-bold text-white shadow-sm shadow-[#e56b24]/25 transition hover:bg-[#d15c18] sm:inline-flex"
+          class="hidden items-center gap-2 rounded-xl bg-[#0d9488] px-4 py-2.5 text-[15px] font-bold text-white shadow-sm shadow-[#0d9488]/25 transition hover:bg-[#0f766e] sm:inline-flex"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -128,14 +128,14 @@ function closeMenu() {
           v-for="link in navLinks"
           :key="link.to"
           :to="link.to"
-          class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-[#e56b24] dark:text-slate-200 dark:hover:bg-slate-900 dark:hover:text-[#e8c652]"
+          class="rounded-lg px-3 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-100 hover:text-[#0d9488] dark:text-slate-200 dark:hover:bg-slate-900 dark:hover:text-[#2dd4bf]"
           @click="closeMenu"
         >
           {{ link.label }}
         </NuxtLink>
         <a
           :href="businessInfo.phones[0].tel"
-          class="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-[#e56b24] px-4 py-2.5 text-sm font-semibold text-white"
+          class="mt-1 inline-flex items-center justify-center gap-2 rounded-xl bg-[#0d9488] px-4 py-2.5 text-sm font-semibold text-white"
           @click="closeMenu"
         >
           <span>اتصل الآن:</span>

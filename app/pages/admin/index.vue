@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 useSeoMeta({
   title: 'لوحة تحكم الإدارة | شركة سليم لصيانة الأجهزة المنزلية',
 })
@@ -340,8 +340,8 @@ async function deleteItem(id: string) {
             class="rounded-2xl px-4 py-2.5 text-xs font-bold transition sm:text-sm"
             :class="
               activeTab === tab.key
-                ? 'bg-[#e56b24] text-white shadow-sm'
-                : 'border border-slate-200 bg-white text-slate-700 hover:border-[#e56b24]/50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
+                ? 'bg-[#0d9488] text-white shadow-sm'
+                : 'border border-slate-200 bg-white text-slate-700 hover:border-[#0d9488]/50 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
             "
             @click="activeTab = tab.key as TabKey; showForm = false"
           >
@@ -352,7 +352,7 @@ async function deleteItem(id: string) {
         <button
           v-if="sessionInfo.supabaseConfigured"
           type="button"
-          class="rounded-2xl bg-[#0858a6] px-5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#064585] sm:text-sm"
+          class="rounded-2xl bg-[#0284c7] px-5 py-2.5 text-xs font-bold text-white shadow-sm transition hover:bg-[#0369a1] sm:text-sm"
           @click="openCreate"
         >
           + إضافة جديد
@@ -362,7 +362,7 @@ async function deleteItem(id: string) {
       <!-- Form Modal / Card -->
       <div
         v-if="showForm"
-        class="mt-6 rounded-3xl border border-[#e56b24]/40 bg-white p-6 shadow-lg dark:border-[#e8c652]/30 dark:bg-slate-900"
+        class="mt-6 rounded-3xl border border-[#0d9488]/40 bg-white p-6 shadow-lg dark:border-[#2dd4bf]/30 dark:bg-slate-900"
       >
         <div class="mb-5 flex items-center justify-between">
           <h2 class="text-lg font-bold text-slate-900 dark:text-white">
@@ -508,7 +508,7 @@ async function deleteItem(id: string) {
             <button
               type="submit"
               :disabled="saving"
-              class="rounded-xl bg-[#e56b24] px-6 py-2.5 text-xs font-bold text-white transition hover:bg-[#d15c18] disabled:opacity-60"
+              class="rounded-xl bg-[#0d9488] px-6 py-2.5 text-xs font-bold text-white transition hover:bg-[#0f766e] disabled:opacity-60"
             >
               {{ saving ? 'جاري الحفظ...' : 'حفظ' }}
             </button>
@@ -555,7 +555,7 @@ async function deleteItem(id: string) {
             >
               <div>
                 <img :src="item.src" :alt="item.title" class="aspect-[4/3] w-full rounded-xl object-cover" />
-                <span class="mt-2 inline-block rounded-full bg-[#e56b24]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#e56b24]">{{ item.category }}</span>
+                <span class="mt-2 inline-block rounded-full bg-[#0d9488]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#0d9488]">{{ item.category }}</span>
                 <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">{{ item.title }}</h3>
               </div>
               <div class="mt-4 flex gap-2 border-t border-slate-100 pt-3 dark:border-slate-800">
@@ -575,7 +575,7 @@ async function deleteItem(id: string) {
               <div>
                 <div class="flex items-center justify-between text-xs">
                   <span class="font-bold text-slate-900 dark:text-white">{{ item.name }}</span>
-                  <span class="text-[#e8c652]">★ {{ item.rating }}</span>
+                  <span class="text-[#2dd4bf]">★ {{ item.rating }}</span>
                 </div>
                 <div class="mt-0.5 text-[11px] text-slate-500">{{ item.area }} • {{ item.service }}</div>
                 <p class="mt-3 text-xs leading-relaxed text-slate-700 dark:text-slate-300">"{{ item.quote }}"</p>
@@ -597,7 +597,7 @@ async function deleteItem(id: string) {
               <div>
                 <img :src="item.image" :alt="item.title" class="aspect-[16/9] w-full rounded-xl object-cover" />
                 <div class="mt-2 flex items-center justify-between text-[11px] text-slate-500">
-                  <span class="font-semibold text-[#e56b24]">{{ item.category }}</span>
+                  <span class="font-semibold text-[#0d9488]">{{ item.category }}</span>
                   <span>{{ item.published_at }}</span>
                 </div>
                 <h3 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">{{ item.title }}</h3>

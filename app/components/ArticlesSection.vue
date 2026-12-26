@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 const { articles } = useSiteContent()
 
 const latestArticles = computed(() => articles.value.slice(0, 3))
@@ -9,7 +9,7 @@ const latestArticles = computed(() => articles.value.slice(0, 3))
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="mx-auto max-w-2xl text-center" data-aos="fade-up">
         <span
-          class="inline-block rounded-full bg-[#e56b24]/10 px-4 py-1 text-sm font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+          class="inline-block rounded-full bg-[#0d9488]/10 px-4 py-1 text-sm font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
         >
           المقالات والنصائح
         </span>
@@ -45,7 +45,7 @@ const latestArticles = computed(() => articles.value.slice(0, 3))
             <div>
               <div class="flex items-center justify-between gap-2 text-xs">
                 <span
-                  class="rounded-full bg-[#e56b24]/10 px-3 py-1 font-semibold text-[#e56b24] dark:bg-[#e8c652]/15 dark:text-[#e8c652]"
+                  class="rounded-full bg-[#0d9488]/10 px-3 py-1 font-semibold text-[#0d9488] dark:bg-[#2dd4bf]/15 dark:text-[#2dd4bf]"
                 >
                   {{ article.category }}
                 </span>
@@ -57,7 +57,7 @@ const latestArticles = computed(() => articles.value.slice(0, 3))
               <h3 class="mt-4 text-lg font-bold leading-snug text-slate-900 dark:text-white">
                 <NuxtLink
                   :to="`/articles/${article.slug}`"
-                  class="transition hover:text-[#e56b24] dark:hover:text-[#e8c652]"
+                  class="transition hover:text-[#0d9488] dark:hover:text-[#2dd4bf]"
                 >
                   {{ article.title }}
                 </NuxtLink>
@@ -69,7 +69,7 @@ const latestArticles = computed(() => articles.value.slice(0, 3))
 
             <NuxtLink
               :to="`/articles/${article.slug}`"
-              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0858a6] transition hover:text-[#e56b24] dark:text-[#e8c652]"
+              class="mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-[#0284c7] transition hover:text-[#0d9488] dark:text-[#2dd4bf]"
             >
               <span>اقرأ المقال كاملاً</span>
               <span>←</span>
@@ -81,7 +81,7 @@ const latestArticles = computed(() => articles.value.slice(0, 3))
       <div class="mt-10 text-center" data-aos="fade-up">
         <NuxtLink
           to="/articles"
-          class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-800 shadow-xs transition hover:border-[#e56b24] hover:text-[#e56b24] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-[#e8c652] dark:hover:text-[#e8c652]"
+          class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-800 shadow-xs transition hover:border-[#0d9488] hover:text-[#0d9488] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-[#2dd4bf] dark:hover:text-[#2dd4bf]"
         >
           <span>عرض جميع المقالات</span>
           <span>←</span>

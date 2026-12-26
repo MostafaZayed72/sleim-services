@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
 </script>
 
@@ -21,12 +21,12 @@ import { businessInfo } from '~/data/business'
     <a
       :href="businessInfo.phones[0].tel"
       aria-label="اتصال مباشر"
-      class="animate-contact-shake relative flex h-11 w-11 items-center justify-center rounded-full bg-[#e56b24] text-white shadow-lg shadow-[#e56b24]/35 transition hover:scale-105 hover:bg-[#d15c18] sm:h-13 sm:w-13"
+      class="animate-contact-shake relative flex h-11 w-11 items-center justify-center rounded-full bg-[#0d9488] text-white shadow-lg shadow-[#0d9488]/35 transition hover:scale-105 hover:bg-[#0f766e] sm:h-13 sm:w-13"
       style="animation-delay: 1.3s"
     >
       <span
         aria-hidden="true"
-        class="pointer-events-none absolute inset-0 -z-10 animate-ping rounded-full bg-[#e56b24]/60"
+        class="pointer-events-none absolute inset-0 -z-10 animate-ping rounded-full bg-[#0d9488]/60"
         style="animation-delay: 0.5s"
       />
       <svg
