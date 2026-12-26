@@ -1,4 +1,5 @@
 import { getEgyptTodayDate, getPublishedArticles } from '../../app/data/business'
+import { serviceCategoriesList } from '../../app/data/services'
 
 export default defineEventHandler((event) => {
   const config = useRuntimeConfig()
@@ -7,12 +8,17 @@ export default defineEventHandler((event) => {
 
   const staticRoutes = [
     { loc: `${siteUrl}/`, changefreq: 'weekly', priority: '1.0', lastmod: today },
-    { loc: `${siteUrl}/brands`, changefreq: 'weekly', priority: '0.9', lastmod: today },
-    { loc: `${siteUrl}/brands/toshiba`, changefreq: 'weekly', priority: '0.9', lastmod: today },
-    { loc: `${siteUrl}/brands/samsung`, changefreq: 'weekly', priority: '0.9', lastmod: today },
+    { loc: `${siteUrl}/services`, changefreq: 'weekly', priority: '0.9', lastmod: today },
     { loc: `${siteUrl}/articles`, changefreq: 'daily', priority: '0.9', lastmod: today },
     { loc: `${siteUrl}/privacy`, changefreq: 'yearly', priority: '0.5', lastmod: today },
   ]
+
+  const serviceRoutes = serviceCategoriesList.map((service) => ({
+    loc: `${siteUrl}/services/${service.slug}`,
+    changefreq: 'weekly',
+    priority: '0.9',
+    lastmod: today,
+  }))
 
   const articleRoutes = getPublishedArticles().map((article) => ({
     loc: `${siteUrl}/articles/${article.slug}`,
@@ -21,7 +27,7 @@ export default defineEventHandler((event) => {
     lastmod: article.publishedAt,
   }))
 
-  const urls = [...staticRoutes, ...articleRoutes]
+  const urls = [...staticRoutes, ...serviceRoutes, ...articleRoutes]
     .map(
       (entry) => `  <url>
     <loc>${entry.loc}</loc>

@@ -1,7 +1,19 @@
 <script setup lang="ts">
-import { businessInfo } from '~/data/business'
-
 const { services } = useSiteContent()
+
+const fallbackSlugs: Record<string, string> = {
+  washing: 'washing-machines',
+  fridge: 'refrigerators',
+  ac: 'air-conditioners',
+  stove: 'stoves-ovens',
+  dishwasher: 'dishwashers-microwaves',
+  tools: 'electronics',
+}
+
+function getServiceLink(service: any) {
+  const slug = service.slug || fallbackSlugs[service.icon] || ''
+  return slug ? `/services/${slug}` : '/services'
+}
 </script>
 
 <template>
@@ -17,15 +29,16 @@ const { services } = useSiteContent()
           صيانة شاملة لجميع الأجهزة المنزلية
         </h2>
         <p class="mt-3 text-base text-slate-600 dark:text-slate-400">
-          فريق هندسي وفني مجهز لإصلاح الأعطال في منزلك بدقة وسرعة مع توفير قطع الغيار الأصلية.
+          فريق هندسي وفني مجهز لإصلاح الأعطال في منزلك بدقة وسرعة مع توفير قطع الغيار الأصلية وضمان 6 شهور.
         </p>
       </div>
 
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <article
+        <NuxtLink
           v-for="(service, index) in services"
           :key="service.id"
-          class="group relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e56b24]/50 hover:shadow-xl hover:shadow-[#e56b24]/5 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-[#e8c652]/50"
+          :to="getServiceLink(service)"
+          class="group relative flex flex-col overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e56b24]/50 hover:shadow-xl hover:shadow-[#e56b24]/5 dark:border-slate-800 dark:bg-slate-900/70 dark:hover:border-[#e8c652]/50"
           data-aos="fade-up"
           :data-aos-delay="(index % 3) * 100"
         >
@@ -150,69 +163,32 @@ const { services } = useSiteContent()
             </div>
           </div>
 
-          <div class="p-6">
-            <h3 class="text-xl font-bold text-slate-900 dark:text-white">
-              {{ service.title }}
-            </h3>
-            <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              {{ service.description }}
-            </p>
+          <div class="flex flex-1 flex-col justify-between p-6">
+            <div>
+              <h3 class="text-xl font-bold text-slate-900 transition group-hover:text-[#e56b24] dark:text-white dark:group-hover:text-[#e8c652]">
+                {{ service.title }}
+              </h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-400">
+                {{ service.description }}
+              </p>
+            </div>
+
+            <div class="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#0858a6] dark:text-[#e8c652]">
+              <span>تفاصيل القسم وحجز فني</span>
+              <span>←</span>
+            </div>
           </div>
-        </article>
+        </NuxtLink>
       </div>
 
-      <!-- Brands Serviced Strip -->
-      <div
-        class="mt-14 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900/70"
-        data-aos="fade-up"
-      >
-        <div class="text-center">
-          <h3 class="text-lg font-bold text-slate-900 dark:text-white">
-            نقدم خدمات الصيانة لجميع الماركات العالمية والمحلية (خارج الضمان)
-          </h3>
-          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">
-            تُذكر أسماء الماركات التالية لتوضيح أنواع الأجهزة التي يتخصص فنيونا في إصلاحها، دون أي تبعية للتوكيلات الرسمية.
-          </p>
-        </div>
-
-        <div class="mt-6 flex flex-wrap items-center justify-center gap-2.5">
-          <template v-for="brand in businessInfo.brandsServiced" :key="brand">
-            <NuxtLink
-              v-if="brand.includes('Toshiba')"
-              to="/brands/toshiba"
-              dir="ltr"
-              class="rounded-full border border-[#e56b24]/45 bg-[#e56b24]/5 px-4 py-1.5 text-xs font-bold text-[#e56b24] transition hover:bg-[#e56b24] hover:text-white dark:border-[#e8c652]/45 dark:bg-[#e8c652]/10 dark:text-[#e8c652] dark:hover:bg-[#e8c652] dark:hover:text-navy-950"
-            >
-              {{ brand }}
-            </NuxtLink>
-            <NuxtLink
-              v-else-if="brand.includes('Samsung')"
-              to="/brands/samsung"
-              dir="ltr"
-              class="rounded-full border border-[#0858a6]/45 bg-[#0858a6]/5 px-4 py-1.5 text-xs font-bold text-[#0858a6] transition hover:bg-[#0858a6] hover:text-white dark:border-sky-400/45 dark:bg-sky-400/10 dark:text-sky-300 dark:hover:bg-sky-400 dark:hover:text-navy-950"
-            >
-              {{ brand }}
-            </NuxtLink>
-            <NuxtLink
-              v-else
-              to="/brands"
-              dir="ltr"
-              class="rounded-full border border-slate-200 bg-slate-50 px-4 py-1.5 text-xs font-semibold text-slate-700 transition hover:border-[#0858a6]/50 hover:text-[#0858a6] dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-[#e8c652]/50 dark:hover:text-[#e8c652]"
-            >
-              {{ brand }}
-            </NuxtLink>
-          </template>
-        </div>
-
-        <div class="mt-5 text-center">
-          <NuxtLink
-            to="/brands"
-            class="inline-flex items-center gap-1.5 text-xs font-bold text-[#0858a6] transition hover:text-[#e56b24] dark:text-[#e8c652]"
-          >
-            <span>تصفح جميع الماركات التي نصلحها</span>
-            <span>←</span>
-          </NuxtLink>
-        </div>
+      <div class="mt-10 text-center" data-aos="fade-up">
+        <NuxtLink
+          to="/services"
+          class="inline-flex items-center gap-2 rounded-2xl border border-slate-300 bg-white px-6 py-3 text-sm font-bold text-slate-800 shadow-xs transition hover:border-[#e56b24] hover:text-[#e56b24] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-[#e8c652] dark:hover:text-[#e8c652]"
+        >
+          <span>تصفح جميع أقسام الصيانة</span>
+          <span>←</span>
+        </NuxtLink>
       </div>
     </div>
   </section>

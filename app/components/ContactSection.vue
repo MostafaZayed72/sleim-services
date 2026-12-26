@@ -5,7 +5,6 @@ const form = reactive({
   name: '',
   phone: '',
   appliance: 'غسالة ملابس أوتوماتيك',
-  brand: '',
   location: '',
   notes: '',
 })
@@ -25,7 +24,6 @@ function submitToWhatsapp() {
     form.name ? `• الاسم: ${form.name}` : '',
     form.phone ? `• رقم الهاتف: ${form.phone}` : '',
     `• نوع الجهاز: ${form.appliance}`,
-    form.brand ? `• الماركة: ${form.brand}` : '',
     form.location ? `• العنوان / المنطقة: ${form.location}` : '',
     form.notes ? `• وصف العطل: ${form.notes}` : '',
   ].filter(Boolean)
@@ -175,7 +173,7 @@ function submitToWhatsapp() {
               />
             </div>
 
-            <div>
+            <div class="sm:col-span-2">
               <label for="appliance-type" class="mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-300">
                 نوع الجهاز
               </label>
@@ -188,19 +186,6 @@ function submitToWhatsapp() {
                   {{ option }}
                 </option>
               </select>
-            </div>
-
-            <div>
-              <label for="brand-name" class="mb-1.5 block text-sm font-medium text-slate-700 dark:text-slate-300">
-                الماركة (إن وجدت)
-              </label>
-              <input
-                id="brand-name"
-                v-model="form.brand"
-                type="text"
-                placeholder="مثال: إل جي، زانوسي، توشيبا..."
-                class="w-full rounded-xl border border-slate-300 bg-slate-50 px-4 py-2.5 text-sm text-slate-900 outline-none transition focus:border-[#e56b24] focus:ring-2 focus:ring-[#e56b24]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white"
-              />
             </div>
 
             <div class="sm:col-span-2">
