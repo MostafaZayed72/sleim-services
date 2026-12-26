@@ -1,9 +1,15 @@
 ﻿<script setup lang="ts">
 import { businessInfo } from '~/data/business'
+
+const route = useRoute()
+const isServiceLanding = computed(() => route.path.startsWith('/services/'))
 </script>
 
 <template>
-  <div class="fixed bottom-5 left-5 z-40 flex flex-col gap-3">
+  <div
+    class="fixed left-5 z-40 flex flex-col gap-3"
+    :class="isServiceLanding ? 'bottom-20 md:bottom-5' : 'bottom-5'"
+  >
     <a
       :href="businessInfo.phones[1].whatsapp"
       target="_blank"

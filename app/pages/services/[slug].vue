@@ -4,6 +4,17 @@ import { businessInfo } from '~/data/business'
 
 const route = useRoute()
 const slug = computed(() => String(route.params.slug || '').toLowerCase())
+const callbackPhone = ref('')
+
+function requestCallback() {
+  const phone = callbackPhone.value.trim()
+  if (!phone) return
+  const msg = encodeURIComponent(
+    `السلام عليكم، أرجو معاودة الاتصال بي بخصوص ${service.value?.nameAr || 'صيانة جهاز منزلي'} على الرقم: ${phone}`
+  )
+  window.open(`${businessInfo.phones[1].whatsapp}?text=${msg}`, '_blank', 'noopener,noreferrer')
+  callbackPhone.value = ''
+}
 
 const service = computed(() => serviceCategories[slug.value])
 
@@ -175,6 +186,27 @@ const steps = [
                 <span dir="ltr">{{ businessInfo.phones[1].display }}</span>
               </a>
             </div>
+
+            <!-- Instant 1-Field Callback Form -->
+            <form
+              class="mt-5 flex max-w-xl flex-col gap-2.5 rounded-2xl border border-white/15 bg-white/10 p-3 backdrop-blur-md sm:flex-row"
+              @submit.prevent="requestCallback"
+            >
+              <input
+                v-model="callbackPhone"
+                type="tel"
+                required
+                dir="ltr"
+                placeholder="اكتب رقم موبايلك لمعاودة الاتصال خلال دقائق (01xxxxxxxxx)"
+                class="flex-1 rounded-xl border border-white/15 bg-navy-950/70 px-4 py-2.5 text-right text-sm text-white placeholder-slate-300 outline-none focus:border-[#2dd4bf]"
+              />
+              <button
+                type="submit"
+                class="shrink-0 rounded-xl bg-[#2dd4bf] px-5 py-2.5 text-sm font-extrabold text-slate-950 transition hover:bg-[#5eead4]"
+              >
+                اطلب مكالمة فورية
+              </button>
+            </form>
           </div>
 
           <div class="lg:col-span-5">
@@ -320,5 +352,28 @@ const steps = [
         </div>
       </div>
     </section>
+
+    <!-- Sticky Mobile Conversion Bar -->
+    <div
+      class="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 p-3 shadow-[0_-8px_25px_rgba(15,23,42,0.12)] backdrop-blur-md md:hidden dark:border-slate-800 dark:bg-navy-950/95"
+    >
+      <div class="mx-auto grid max-w-md grid-cols-2 gap-2.5">
+        <a
+          :href="businessInfo.phones[0].tel"
+          class="flex items-center justify-center gap-2 rounded-xl bg-[#0d9488] px-3 py-3 text-sm font-extrabold text-white shadow-md"
+        >
+          <span>اتصل الآن</span>
+        </a>
+        <a
+          :href="whatsappUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-3 py-3 text-sm font-extrabold text-white shadow-md"
+        >
+          <WhatsappIcon class="h-4 w-4" />
+          <span>واتساب فوري</span>
+        </a>
+      </div>
+    </div>
   </div>
 </template>
