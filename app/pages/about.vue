@@ -67,7 +67,7 @@ useHead({
             <ul class="mt-3 grid gap-3 sm:grid-cols-2">
               <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-950/60">
                 <div class="text-slate-500 dark:text-slate-400">الاسم التجاري</div>
-                <div class="mt-1 font-bold text-slate-900 dark:text-white">سليم سيرفس — شركة سليم لصيانة الأجهزة المنزلية</div>
+                <div class="mt-1 font-bold text-slate-900 dark:text-white">سليم سيرفس — شركة سليم لصيانة الأجهزة المنزلية (الموقع الرسمي: talaby.net)</div>
               </li>
               <li class="rounded-2xl border border-slate-200 bg-slate-50 p-4 text-xs dark:border-slate-800 dark:bg-slate-950/60">
                 <div class="text-slate-500 dark:text-slate-400">السجل التجاري والبطاقة الضريبية</div>
