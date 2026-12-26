@@ -50,6 +50,13 @@ import { businessInfo } from '~/data/business'
           </a>
           <span class="text-slate-300 dark:text-slate-700">|</span>
           <NuxtLink
+            to="/about"
+            class="font-semibold text-slate-700 transition hover:text-[#e56b24] dark:text-slate-300 dark:hover:text-[#e8c652]"
+          >
+            من نحن
+          </NuxtLink>
+          <span class="text-slate-300 dark:text-slate-700">|</span>
+          <NuxtLink
             to="/privacy"
             class="font-semibold text-slate-700 transition hover:text-[#e56b24] dark:text-slate-300 dark:hover:text-[#e8c652]"
           >

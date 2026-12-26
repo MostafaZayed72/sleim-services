@@ -9,6 +9,7 @@ const navLinks = [
   { label: 'معرض الأعمال', to: '/#gallery' },
   { label: 'آراء العملاء', to: '/#testimonials' },
   { label: 'المقالات', to: '/articles' },
+  { label: 'من نحن', to: '/about' },
   { label: 'تواصل معنا', to: '/#contact' },
 ]
 
