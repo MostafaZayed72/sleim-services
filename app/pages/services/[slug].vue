@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { serviceCategories, serviceCategoriesList } from '~/data/services'
 import { businessInfo } from '~/data/business'
-import { GADS_CONVERSIONS, trackGoogleAdsConversion } from '~/plugins/gtag.client'
+import { GADS_CONVERSIONS, trackGoogleAdsConversion } from '~/utils/googleAds'
 
 const route = useRoute()
 const slug = computed(() => String(route.params.slug || '').toLowerCase())
